@@ -73,6 +73,14 @@ def main():
         df = pd.DataFrame(rows, columns=COLUMNS[name])
         con.execute(f"CREATE TABLE {name} AS SELECT * FROM df")
         print(f"{name}: {len(df):,} rows")
+    
+    for sql_file in sorted(Path("src/sql").glob("*.sql")):   # added after sql file created
+        print("running", sql_file.name)
+        con.execute(sql_file.read_text())
+    n = con.execute("SELECT count(*) FROM stg_trials").fetchone()[0]
+    print(f"stg_trials: {n:,} trials kept")
+        
+        
     con.close()
 
 

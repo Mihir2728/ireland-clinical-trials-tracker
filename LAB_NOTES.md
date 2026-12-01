@@ -69,3 +69,54 @@ d) Trials by overall_status:
 ### Other lessons
 - Save before running (the ● on a tab = unsaved). Turned on Auto Save.
 - query.py needs the SQL after the filename; the ▶ button runs it with nothing, so sys.argv[1] fails.
+
+## Lab 3: SQL staging (src/sql/01_staging.sql)
+
+### What the staging step does
+- stg_sites_ie: sites where country is exactly 'Ireland' (Northern Ireland sites are
+  listed under United Kingdom, so they are excluded)
+- stg_trials: interventional trials, started 2015 or later, with at least one Irish site
+- Phases and statuses mapped to readable labels with CASE WHEN
+- Dates like '2008-02' get '-01' added; TRY_CAST gives NULL instead of crashing
+
+### Funnel: how the filters narrow the data
+| Step | Trials |
+|---|---|
+| All trials matching "Ireland" | 3,172 |
+| Interventional only | 2,656 |
+| + started 2015 or later | 1,400 |
+| + at least one site in Ireland | 1,369 |
+- 13 trials had no usable start date and were dropped
+- Only 31 of the 1,400 recent trials had no exact Irish site, so the loose search was mostly accurate
+
+### Phase mix (1,369 trials)
+- No phase (device/procedure/behavioural): 579 (42%)
+- Phase 3: 494 · Phase 2: 157 · Phase 4: 42 · Phase 1/2: 39 · Phase 1: 33 · Phase 2/3: 25
+- Ireland hosts mostly late-stage drug trials and a lot of device research (medtech sector);
+  very few first-in-human studies
+
+### Status mix
+- Completed 619 · Active 492 · Unknown 140 · Stopped 118
+- 492 active trials = current demand for CRAs, coordinators and data managers
+- "Unknown" (10%) = sponsor stopped updating the record, so registry statuses aren't fully reliable
+
+### Phase mapping check
+- All 8 raw phase values mapped to the right label; nothing fell into "Not reported"
+- Totals add up to 1,369 (579+494+157+42+39+30+25+3), so no trial was lost in the CASE logic
+- EARLY_PHASE1 (3 trials) correctly grouped with Phase 1
+
+### Trials started per year
+- Steady at about 100–140 per year from 2015 to 2025
+- 2020 lowest (100): possibly COVID, not confirmed
+- 2026 (66) is incomplete: the year isn't over, and trials are often registered after they start
+- 2027 (2) = planned start dates for trials not yet open
+- So the dashboard must mark the latest years as incomplete
+
+### Bugs and lessons
+1. Typed 2025 instead of 2015 in the date filter → only 197 trials kept, no error.
+   Found it by counting after each filter step and checking min(start_date).
+   Lesson: check results against an independent count.
+2. SQL quotes: 'single quotes' = text, "double quotes" = column names.
+   "Ireland" made DuckDB look for a column called Ireland.
+3. GROUP BY rule: every column in SELECT must be in GROUP BY or inside an
+   aggregate like count(). SELECT phase ... GROUP BY status fails.
