@@ -120,3 +120,57 @@ d) Trials by overall_status:
    "Ireland" made DuckDB look for a column called Ireland.
 3. GROUP BY rule: every column in SELECT must be in GROUP BY or inside an
    aggregate like count(). SELECT phase ... GROUP BY status fails.
+
+   ## Lab 4: Standardise sponsors, therapeutic areas and sites
+
+### How it works
+- Cleaning rules live in reference CSVs (reference/), not in code, so anyone can edit them
+- build_db.py loads every CSV as a ref_ table before the SQL files run
+- 02_enrich.sql builds int_trials (clean sponsor), int_trial_areas / int_primary_area, int_sites
+
+### 4B: Sponsors (top after cleaning)
+- University College Dublin 70 · MSD 60 · University College Cork 58 · RCSI 48 ·
+  Bristol Myers Squibb 47 · AbbVie 40 · Trinity College Dublin 39 · University of Limerick 38 ·
+  Roche 26 · University of Galway 26+
+- Finding: Irish universities run more trials with Irish sites than most pharma companies
+- Fixes needed: "University of Dublin, Trinity College" (different word order),
+  "National University of Ireland, Galway, Ireland" (comma in the name)
+
+### 4C: Therapeutic areas (primary area per trial)
+- Query: SELECT primary_area, count(*) AS n FROM int_primary_area GROUP BY primary_area ORDER BY n DESC
+- Results: ____
+- "Other / not classified": ____ trials
+- Check: 1,369 rows, 1,369 unique trials (one primary area each)
+
+### 4D: Busiest Irish sites
+1. St James's Hospital, Dublin 208
+2. Beaumont Hospital, Dublin 191
+3. St Vincent's University Hospital, Dublin 183
+4. Cork University Hospital 162
+5. Mater Misericordiae University Hospital, Dublin 156
+6. University Hospital Galway 138
+7. Tallaght University Hospital, Dublin 80
+8. University Hospital Limerick 58
+9. University Hospital Waterford 51
+10. Children's Health Ireland 49
+- Dublin dominates: 6 of the top 10 sites
+
+### Finding: sponsors hide some site names
+- Unmatched names include "Novartis Investigative Site" (20), "Research Site" (20),
+  "GSK Investigational Site" (15) and 19 blank (NaN) names
+- These are placeholders, not real hospitals, so they can't be standardised
+- Atlantia Food Clinical Trials / Atlantia Clinical Trials (Cork) is a commercial
+  trial site, not a hospital: worth noting as a local employer
+
+### New SQL ideas
+- LIKE 'X%' (starts with) and ILIKE '%x%' (contains, any case)
+- Window function: row_number() OVER (PARTITION BY ... ORDER BY ...) to keep the best match
+- LEFT JOIN keeps unmatched rows; coalesce(a, b) falls back to the original value
+- min_by(value, priority) picks the value with the lowest priority
+- CSV: a value containing a comma must be in double quotes
+
+### Bugs and lessons
+- Created "references" as a file inside src instead of a folder "reference" at the
+  top level → the CSVs never loaded → "Table ref_sponsor_aliases does not exist".
+  Lesson: check the "loaded ..." lines print before trusting the run.
+- Typo: "conda active" instead of "conda activate".

@@ -73,6 +73,10 @@ def main():
         df = pd.DataFrame(rows, columns=COLUMNS[name])
         con.execute(f"CREATE TABLE {name} AS SELECT * FROM df")
         print(f"{name}: {len(df):,} rows")
+        
+    for csv in sorted(Path("reference").glob("*.csv")):
+        con.execute(f"CREATE TABLE ref_{csv.stem} AS SELECT * FROM read_csv('{csv}', header=true)")
+        print("loaded", csv.name)
     
     for sql_file in sorted(Path("src/sql").glob("*.sql")):   # added after sql file created
         print("running", sql_file.name)

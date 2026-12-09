@@ -1,0 +1,23 @@
+priority,pattern,area
+1,Neoplasms,Oncology
+2,Hemic and Lymphatic,Haematology
+3,Cardiovascular Diseases,Cardiovascular
+4,Nervous System Diseases,Neurology
+5,Mental Disorders,Mental health
+6,Substance-Related,Mental health
+7,Immune System Diseases,Immunology
+8,Infection,Infectious disease
+9,Virus Diseases,Infectious disease
+10,Metabolic Diseases,Metabolic & endocrine
+11,Endocrine System Diseases,Metabolic & endocrine
+12,Respiratory Tract Diseases,Respiratory
+13,Digestive System Diseases,Gastro & liver
+14,Skin and Connective Tissue,Dermatology
+15,Musculoskeletal Diseases,Musculoskeletal
+16,Urogenital Diseases,Renal & urology
+17,Pregnancy Complications,Women's health
+18,Eye Diseases,Ophthalmology
+19,Otorhinolaryngologic,ENT
+20,Stomatognathic,Dental & oral
+21,Wounds and Injuries,Trauma & injury
+22,Congenital,Congenital & genetic
