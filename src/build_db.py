@@ -83,7 +83,14 @@ def main():
         con.execute(sql_file.read_text())
     n = con.execute("SELECT count(*) FROM stg_trials").fetchone()[0]
     print(f"stg_trials: {n:,} trials kept")
-        
+    
+    Path("data/marts").mkdir(parents=True, exist_ok=True)
+    marts = [r[0] for r in con.execute(
+        "SELECT table_name FROM information_schema.tables WHERE table_name LIKE 'mart_%'"
+    ).fetchall()]
+    for m in marts:
+        con.execute(f"COPY {m} TO 'data/marts/{m}.csv' (HEADER)")
+    print("exported", len(marts), "marts to data/marts/")  
         
     con.close()
 

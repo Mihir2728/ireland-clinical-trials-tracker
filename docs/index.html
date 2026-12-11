@@ -1,0 +1,1816 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ireland clinical trials tracker</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 1100px; margin: 0 auto;
+         padding: 24px; color: #222; background: #fafaf8; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+           gap: 12px; margin: 20px 0; }
+  .tile, .card { background: white; border: 1px solid #e3e3de; border-radius: 10px; padding: 16px; }
+  .num { font-size: 32px; font-weight: 700; }
+  .card { margin-bottom: 16px; }
+  .note { color: #666; font-size: 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #eee; }
+  .scroll { max-height: 420px; overflow: auto; }
+</style></head>
+<body>
+<h1>Ireland clinical trials tracker</h1>
+<p class="note">Interventional trials with at least one site in the Republic of Ireland,
+started 2015 or later. Source: ClinicalTrials.gov. Built 11 December 2026.</p>
+
+<div class="tiles"><div class="tile"><div class="num">1,369</div><div>trials with a site in Ireland</div></div><div class="tile"><div class="num">492</div><div>active right now</div></div><div class="tile"><div class="num">220</div><div>sponsors with an active trial</div></div><div class="tile"><div class="num">57%</div><div>industry-sponsored</div></div></div>
+
+<div class="card"><h2>Who is running trials in Ireland right now?</h2>
+<p class="note">Sponsors with at least one active trial. Active trials need CRAs,
+coordinators, data managers and safety staff, often hired through a CRO or the site.</p>
+<div class="scroll"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>sponsor</th>
+      <th>sponsor_type</th>
+      <th>active_trials</th>
+      <th>started_last_24m</th>
+      <th>latest_start</th>
+      <th>main_area</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>MSD</td>
+      <td>Industry</td>
+      <td>35</td>
+      <td>8</td>
+      <td>2026-02-16</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>RCSI</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>23</td>
+      <td>18</td>
+      <td>2026-05-01</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Bristol Myers Squibb</td>
+      <td>Industry</td>
+      <td>20</td>
+      <td>7</td>
+      <td>2026-12-16</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>University College Dublin</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>15</td>
+      <td>12</td>
+      <td>2026-08-01</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>AbbVie</td>
+      <td>Industry</td>
+      <td>15</td>
+      <td>1</td>
+      <td>2025-06-17</td>
+      <td>Gastro &amp; liver</td>
+    </tr>
+    <tr>
+      <td>AstraZeneca</td>
+      <td>Industry</td>
+      <td>11</td>
+      <td>6</td>
+      <td>2027-11-23</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>University College Cork</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>10</td>
+      <td>9</td>
+      <td>2026-10-01</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Cancer Trials Ireland</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>10</td>
+      <td>3</td>
+      <td>2026-10-01</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Eli Lilly</td>
+      <td>Industry</td>
+      <td>9</td>
+      <td>4</td>
+      <td>2026-05-13</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Takeda</td>
+      <td>Industry</td>
+      <td>8</td>
+      <td>6</td>
+      <td>2026-09-10</td>
+      <td>Haematology</td>
+    </tr>
+    <tr>
+      <td>Medtronic</td>
+      <td>Industry</td>
+      <td>7</td>
+      <td>5</td>
+      <td>2025-09-22</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>Roche</td>
+      <td>Industry</td>
+      <td>7</td>
+      <td>4</td>
+      <td>2026-11-11</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Novartis</td>
+      <td>Industry</td>
+      <td>7</td>
+      <td>1</td>
+      <td>2025-11-11</td>
+      <td>Immunology</td>
+    </tr>
+    <tr>
+      <td>Incyte Corporation</td>
+      <td>Industry</td>
+      <td>6</td>
+      <td>3</td>
+      <td>2025-12-09</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>University of Dublin, Trinity College</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>6</td>
+      <td>3</td>
+      <td>2026-06-30</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Novo Nordisk</td>
+      <td>Industry</td>
+      <td>6</td>
+      <td>1</td>
+      <td>2025-10-02</td>
+      <td>Metabolic &amp; endocrine</td>
+    </tr>
+    <tr>
+      <td>Regeneron</td>
+      <td>Industry</td>
+      <td>6</td>
+      <td>1</td>
+      <td>2025-04-14</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Boehringer Ingelheim</td>
+      <td>Industry</td>
+      <td>5</td>
+      <td>4</td>
+      <td>2027-01-11</td>
+      <td>Respiratory</td>
+    </tr>
+    <tr>
+      <td>National University of Ireland, Galway, Ireland</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>5</td>
+      <td>2</td>
+      <td>2026-05-01</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>Daiichi Sankyo</td>
+      <td>Industry</td>
+      <td>5</td>
+      <td>1</td>
+      <td>2025-12-03</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>NRG Oncology</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>5</td>
+      <td>1</td>
+      <td>2024-12-12</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>GSK</td>
+      <td>Industry</td>
+      <td>4</td>
+      <td>3</td>
+      <td>2025-08-11</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Stichting Hemato-Oncologie voor Volwassenen Nederland</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>4</td>
+      <td>2</td>
+      <td>2025-08-05</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Princess Maxima Center for Pediatric Oncology</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>4</td>
+      <td>2</td>
+      <td>2025-10-01</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>argenx</td>
+      <td>Industry</td>
+      <td>4</td>
+      <td>1</td>
+      <td>2025-01-15</td>
+      <td>Haematology</td>
+    </tr>
+    <tr>
+      <td>University of Limerick</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>4</td>
+      <td>1</td>
+      <td>2026-02-09</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Mirati Therapeutics Inc.</td>
+      <td>Industry</td>
+      <td>4</td>
+      <td>1</td>
+      <td>2025-04-24</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>University of Birmingham</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>4</td>
+      <td>0</td>
+      <td>2020-09-17</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Johnson &amp; Johnson</td>
+      <td>Industry</td>
+      <td>4</td>
+      <td>0</td>
+      <td>2024-04-18</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Sanofi</td>
+      <td>Industry</td>
+      <td>4</td>
+      <td>0</td>
+      <td>2024-06-20</td>
+      <td>Immunology</td>
+    </tr>
+    <tr>
+      <td>ETOP IBCSG Partners Foundation</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>3</td>
+      <td>2</td>
+      <td>2026-01-12</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Boston Scientific</td>
+      <td>Industry</td>
+      <td>3</td>
+      <td>2</td>
+      <td>2026-07-07</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>Alnylam Pharmaceuticals</td>
+      <td>Industry</td>
+      <td>3</td>
+      <td>2</td>
+      <td>2026-02-03</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>BeOne Medicines</td>
+      <td>Industry</td>
+      <td>3</td>
+      <td>1</td>
+      <td>2025-06-11</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>DBV Technologies</td>
+      <td>Industry</td>
+      <td>3</td>
+      <td>1</td>
+      <td>2025-06-24</td>
+      <td>Immunology</td>
+    </tr>
+    <tr>
+      <td>Endotronix, Inc.</td>
+      <td>Industry</td>
+      <td>3</td>
+      <td>0</td>
+      <td>2023-11-29</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>DePuy Orthopaedics</td>
+      <td>Industry</td>
+      <td>3</td>
+      <td>0</td>
+      <td>2017-09-19</td>
+      <td>Musculoskeletal</td>
+    </tr>
+    <tr>
+      <td>Amgen</td>
+      <td>Industry</td>
+      <td>3</td>
+      <td>0</td>
+      <td>2024-06-05</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Astellas Pharma Global Development, Inc.</td>
+      <td>Industry</td>
+      <td>3</td>
+      <td>0</td>
+      <td>2024-01-16</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>SparingVision</td>
+      <td>Industry</td>
+      <td>2</td>
+      <td>2</td>
+      <td>2026-09-11</td>
+      <td>Ophthalmology</td>
+    </tr>
+    <tr>
+      <td>University Hospital, Antwerp</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>2</td>
+      <td>2</td>
+      <td>2026-06-01</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>University of Galway</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>2</td>
+      <td>2</td>
+      <td>2025-10-20</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Sligo General Hospital</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>2</td>
+      <td>2</td>
+      <td>2026-04-01</td>
+      <td>Dermatology</td>
+    </tr>
+    <tr>
+      <td>St. James's Hospital, Ireland</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>2</td>
+      <td>2</td>
+      <td>2026-01-14</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Relay Therapeutics, Inc.</td>
+      <td>Industry</td>
+      <td>2</td>
+      <td>2</td>
+      <td>2025-08-26</td>
+      <td>Haematology</td>
+    </tr>
+    <tr>
+      <td>Abbott</td>
+      <td>Industry</td>
+      <td>2</td>
+      <td>2</td>
+      <td>2026-03-31</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>Vertex Pharmaceuticals Incorporated</td>
+      <td>Industry</td>
+      <td>2</td>
+      <td>1</td>
+      <td>2025-09-30</td>
+      <td>Respiratory</td>
+    </tr>
+    <tr>
+      <td>UNICANCER</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>2</td>
+      <td>1</td>
+      <td>2026-06-26</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>German CLL Study Group</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>2</td>
+      <td>1</td>
+      <td>2026-06-18</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>European Myeloma Network B.V.</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>2</td>
+      <td>1</td>
+      <td>2025-12-23</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Eidos Therapeutics, a BridgeBio company</td>
+      <td>Industry</td>
+      <td>2</td>
+      <td>1</td>
+      <td>2025-05-12</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>Mercator MedSystems, Inc.</td>
+      <td>Industry</td>
+      <td>2</td>
+      <td>0</td>
+      <td>2022-08-08</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>Australian and New Zealand Intensive Care Research Centre</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>2</td>
+      <td>0</td>
+      <td>2021-10-26</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>ProVerum Medical</td>
+      <td>Industry</td>
+      <td>2</td>
+      <td>0</td>
+      <td>2024-03-06</td>
+      <td>Renal &amp; urology</td>
+    </tr>
+    <tr>
+      <td>European Organisation for Research and Treatment of Cancer - EORTC</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>2</td>
+      <td>0</td>
+      <td>2023-12-15</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Leiden University Medical Center</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>2</td>
+      <td>0</td>
+      <td>2024-03-11</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Seagen, a wholly owned subsidiary of Pfizer</td>
+      <td>Industry</td>
+      <td>2</td>
+      <td>0</td>
+      <td>2023-09-22</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Travere Therapeutics, Inc.</td>
+      <td>Industry</td>
+      <td>2</td>
+      <td>0</td>
+      <td>2024-04-30</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>Ascendis Pharma A/S</td>
+      <td>Industry</td>
+      <td>2</td>
+      <td>0</td>
+      <td>2024-12-10</td>
+      <td>Musculoskeletal</td>
+    </tr>
+    <tr>
+      <td>Loxo Oncology, Inc.</td>
+      <td>Industry</td>
+      <td>2</td>
+      <td>0</td>
+      <td>2021-09-20</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>University College, London</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>2</td>
+      <td>0</td>
+      <td>2022-04-14</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>ViiV Healthcare</td>
+      <td>Industry</td>
+      <td>2</td>
+      <td>0</td>
+      <td>2024-02-21</td>
+      <td>Immunology</td>
+    </tr>
+    <tr>
+      <td>Imperial College London</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>2</td>
+      <td>0</td>
+      <td>2023-10-18</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Ascendis Pharma Growth Disorders A/S</td>
+      <td>Industry</td>
+      <td>2</td>
+      <td>0</td>
+      <td>2024-07-26</td>
+      <td>Musculoskeletal</td>
+    </tr>
+    <tr>
+      <td>Bayer</td>
+      <td>Industry</td>
+      <td>2</td>
+      <td>0</td>
+      <td>2022-10-14</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>University of Ulster</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>2</td>
+      <td>0</td>
+      <td>2022-02-08</td>
+      <td>Mental health</td>
+    </tr>
+    <tr>
+      <td>The Rotunda Hospital</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>2</td>
+      <td>2025-08-01</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Grifols Therapeutics LLC</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-05-05</td>
+      <td>Respiratory</td>
+    </tr>
+    <tr>
+      <td>Galimedix Therapeutics Inc</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-01-10</td>
+      <td>Ophthalmology</td>
+    </tr>
+    <tr>
+      <td>Zydus Therapeutics Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-09-17</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>Sitryx Therapeutics Ltd</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-02-26</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Feeltect Limited</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-01-15</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>CatalYm GmbH</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-04-16</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Immunovant Sciences GmbH</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-03-18</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>Immutep S.A.S.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-03-21</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Biogen</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-06-09</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>K-Group, Beta, Inc., a wholly owned subsidiary of Zentalis Pharmaceuticals, Inc</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-04-17</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>CSL Behring</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-01-22</td>
+      <td>Haematology</td>
+    </tr>
+    <tr>
+      <td>Revolution Medicines, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-05-06</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Mater Misericordiae University Hospital</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-08-01</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Kerry Group P.L.C</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-07-15</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>Queen's University, Belfast</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-10-01</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Mediar Therapeutics</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-05-05</td>
+      <td>Respiratory</td>
+    </tr>
+    <tr>
+      <td>Cybin IRL Limited</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-12-10</td>
+      <td>Mental health</td>
+    </tr>
+    <tr>
+      <td>Beaumont Hospital</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-12-01</td>
+      <td>Respiratory</td>
+    </tr>
+    <tr>
+      <td>Danish Multiple Sclerosis Hospitals</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-02-01</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>Neuravi Limited</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-02-02</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>Finzelberg GmbH &amp; Co. KG</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-11-01</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Bicara Therapeutics</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-01-28</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Upstream Bio Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-07-02</td>
+      <td>Infectious disease</td>
+    </tr>
+    <tr>
+      <td>University College Hospital Galway</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-11-18</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Intervene, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-07-02</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>University of Calgary</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-06-04</td>
+      <td>Haematology</td>
+    </tr>
+    <tr>
+      <td>Crescent Biopharma, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-02-17</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Vega Therapeutics, Inc</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-10-15</td>
+      <td>Haematology</td>
+    </tr>
+    <tr>
+      <td>Agios Pharmaceuticals, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-05-01</td>
+      <td>Haematology</td>
+    </tr>
+    <tr>
+      <td>Elisabetta Brigo</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-05-07</td>
+      <td>Musculoskeletal</td>
+    </tr>
+    <tr>
+      <td>Instituto de Investigación Sanitaria de la Fundación Jiménez Díaz</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-09-02</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>Technical University of Munich</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-05-04</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>University Hospital, Basel, Switzerland</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-01-01</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Repertoire Immune Medicines</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-12-12</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Chr Hansen - part of Novonesis</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-03-18</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Olema Oncology, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2024-12-16</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Disc Medicine, Inc</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-04-04</td>
+      <td>Metabolic &amp; endocrine</td>
+    </tr>
+    <tr>
+      <td>University of Pittsburgh</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-08-28</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>National Maternity Hospital, Ireland</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-11-07</td>
+      <td>Renal &amp; urology</td>
+    </tr>
+    <tr>
+      <td>Alfasigma S.p.A.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-09-29</td>
+      <td>Gastro &amp; liver</td>
+    </tr>
+    <tr>
+      <td>Pfizer</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-01-06</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Amazentis SA</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-12-10</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Terremoto Biosciences Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-09-23</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Rousselot BVBA</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-03-25</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Zymeworks BC Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-10-21</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>The Humanix</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-11-01</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>Ottimo Pharma Limited</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-12-17</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Luminate Medical, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-10-03</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Aslam Alkadhimi</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-03-01</td>
+      <td>Dental &amp; oral</td>
+    </tr>
+    <tr>
+      <td>Nimbus Wadjet, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-03-31</td>
+      <td>Metabolic &amp; endocrine</td>
+    </tr>
+    <tr>
+      <td>Cappagh National Orthopaedic Hospital</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-01-29</td>
+      <td>Musculoskeletal</td>
+    </tr>
+    <tr>
+      <td>Generate Biomedicines</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-01-20</td>
+      <td>Immunology</td>
+    </tr>
+    <tr>
+      <td>Swedish Orphan Biovitrum</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-05-21</td>
+      <td>Haematology</td>
+    </tr>
+    <tr>
+      <td>Prilenia</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2026-02-01</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>Robert Olson</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-04-16</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Pharvaris Netherlands B.V.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2025-02-01</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>Ionis Pharmaceuticals, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2021-06-14</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>Inotrem</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2019-11-13</td>
+      <td>Infectious disease</td>
+    </tr>
+    <tr>
+      <td>Mats Heyman</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2020-07-13</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Foundry Innovation &amp; Research 1, Limited (FIRE1)</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2019-11-22</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>Exelixis</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2018-06-10</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Washington University School of Medicine</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2021-12-22</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>King's College Hospital NHS Trust</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2021-04-16</td>
+      <td>Ophthalmology</td>
+    </tr>
+    <tr>
+      <td>Santhera Pharmaceuticals</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-11-10</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>Merrion Fertility Clinic</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-01-01</td>
+      <td>Renal &amp; urology</td>
+    </tr>
+    <tr>
+      <td>Iambic Therapeutics, Inc</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-03-25</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>GBG Forschungs GmbH</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2020-10-28</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Saint John of God Intellectual Disability Services - Dublin South East</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-10-01</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>Centre Leon Berard</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2015-06-02</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>National Cancer Institute (NCI)</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2015-11-10</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Hidde van der Ploeg</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-12-01</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Institut de Recherches Internationales Servier</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2019-03-21</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Ottawa Hospital Research Institute</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2021-02-10</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>Abivax S.A.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2023-01-25</td>
+      <td>Gastro &amp; liver</td>
+    </tr>
+    <tr>
+      <td>Verastem, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-03-18</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Vedanta Biosciences, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-05-20</td>
+      <td>Infectious disease</td>
+    </tr>
+    <tr>
+      <td>Zogenix, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2022-03-08</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>H. Lundbeck A/S</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2022-12-19</td>
+      <td>Metabolic &amp; endocrine</td>
+    </tr>
+    <tr>
+      <td>ReCor Medical, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2018-12-14</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>pharmaand GmbH</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2018-05-14</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Synthekine</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2022-01-25</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Associazione Italiana Ematologia Oncologia Pediatrica</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2019-10-09</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Karolinska University Hospital</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2020-11-27</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>British Columbia Cancer Agency</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2019-11-01</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Eisai Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2020-03-23</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Alliance for Clinical Trials in Oncology</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2015-08-06</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Italfarmaco</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-03-26</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Biotest</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2023-09-09</td>
+      <td>Infectious disease</td>
+    </tr>
+    <tr>
+      <td>Mount Sinai Hospital, Canada</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2022-12-12</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>University of Sydney</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2020-03-31</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>UMC Utrecht</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2016-04-11</td>
+      <td>Infectious disease</td>
+    </tr>
+    <tr>
+      <td>Beam Therapeutics Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-06-19</td>
+      <td>Respiratory</td>
+    </tr>
+    <tr>
+      <td>The Netherlands Cancer Institute</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2020-01-01</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>VisionCare, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2022-09-13</td>
+      <td>Ophthalmology</td>
+    </tr>
+    <tr>
+      <td>Vastra Gotaland Region</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2022-09-19</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Corcept Therapeutics</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2022-11-15</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>TWi Biotechnology, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-04-04</td>
+      <td>Dermatology</td>
+    </tr>
+    <tr>
+      <td>OHB Neonatology Ltd.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2019-05-09</td>
+      <td>Respiratory</td>
+    </tr>
+    <tr>
+      <td>UNEEG Medical A/S</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2023-12-04</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>Bold Therapeutics, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2020-08-28</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Patrick Morris</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2022-03-01</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Erasmus University Rotterdam</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-10-04</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Inhibrx Biosciences, Inc</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2021-09-23</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>University of Turin, Italy</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-08-01</td>
+      <td>Respiratory</td>
+    </tr>
+    <tr>
+      <td>Beeline Medicines Corporation</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2021-10-11</td>
+      <td>Immunology</td>
+    </tr>
+    <tr>
+      <td>Tesaro, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2016-07-11</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>QurAlis Corporation</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2022-12-16</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>Day One Biopharmaceuticals, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2023-02-27</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Essilor International</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-03-22</td>
+      <td>Ophthalmology</td>
+    </tr>
+    <tr>
+      <td>Our Lady's Hospice and Care Services</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-08-19</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Xenon Pharmaceuticals Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2023-04-25</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>Immunocore Ltd</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2020-02-25</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Gilead Sciences</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2022-12-12</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2019-09-06</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>University Hospital Muenster</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2019-08-23</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Murdoch Childrens Research Institute</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2021-06-01</td>
+      <td>Infectious disease</td>
+    </tr>
+    <tr>
+      <td>Alliance Foundation Trials, LLC.</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2015-08-01</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>University of Alberta</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2022-06-27</td>
+      <td>Renal &amp; urology</td>
+    </tr>
+    <tr>
+      <td>TORL Biotherapeutics, LLC</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-11-20</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>NHS Greater Glasgow and Clyde</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2020-12-30</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>Academisch Medisch Centrum - Universiteit van Amsterdam (AMC-UvA)</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2022-08-09</td>
+      <td>Respiratory</td>
+    </tr>
+    <tr>
+      <td>Servier Affaires Médicales</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2023-05-03</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>W.L.Gore &amp; Associates</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2022-10-25</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>Inmunova S.A.</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-10-05</td>
+      <td>Haematology</td>
+    </tr>
+    <tr>
+      <td>Breast Cancer Trials, Australia and New Zealand</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2017-08-21</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Cogent Biosciences, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2022-06-27</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>LEO Pharma</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-06-10</td>
+      <td>Immunology</td>
+    </tr>
+    <tr>
+      <td>Medicenna Therapeutics, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2021-08-27</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Population Health Research Institute</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2023-06-22</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>Dyne Therapeutics</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2022-08-12</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>Alpine Immune Sciences Inc, A Subsidiary of Vertex</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-08-30</td>
+      <td>Immunology</td>
+    </tr>
+    <tr>
+      <td>Genmab</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-11-25</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>ECOG-ACRIN Cancer Research Group</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2020-09-15</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Pendulum Therapeutics</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-09-23</td>
+      <td>Metabolic &amp; endocrine</td>
+    </tr>
+    <tr>
+      <td>Gossamer Bio USA, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-09-03</td>
+      <td>Respiratory</td>
+    </tr>
+    <tr>
+      <td>Blueprint Medicines Corporation</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2021-11-30</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>University Hospitals of Derby and Burton NHS Foundation Trust</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2021-02-26</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Melanoma and Skin Cancer Trials Limited</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2019-12-17</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>University Medical Center Nijmegen</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2020-03-01</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>COMPASS Pathways</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2023-02-14</td>
+      <td>Mental health</td>
+    </tr>
+    <tr>
+      <td>PTC Therapeutics</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-03-04</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>Actelion</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2020-01-16</td>
+      <td>Respiratory</td>
+    </tr>
+    <tr>
+      <td>Bioverativ, a Sanofi company</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2021-02-23</td>
+      <td>Haematology</td>
+    </tr>
+    <tr>
+      <td>The Cleveland Clinic</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2024-07-11</td>
+      <td>Metabolic &amp; endocrine</td>
+    </tr>
+    <tr>
+      <td>Summit Therapeutics</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2023-10-26</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Jazz Pharmaceuticals</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2021-12-02</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Savara Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2021-05-19</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Eclipse Medical Ltd.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2020-11-17</td>
+      <td>Other / not classified</td>
+    </tr>
+    <tr>
+      <td>Institute of Cancer Research, United Kingdom</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2022-09-09</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Aarhus University Hospital Skejby</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2017-07-05</td>
+      <td>Cardiovascular</td>
+    </tr>
+    <tr>
+      <td>Greenwich LifeSciences, Inc.</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2022-12-16</td>
+      <td>Oncology</td>
+    </tr>
+    <tr>
+      <td>Region Skane</td>
+      <td>Academic, hospital &amp; other</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2023-08-17</td>
+      <td>Neurology</td>
+    </tr>
+    <tr>
+      <td>Karyopharm Therapeutics Inc</td>
+      <td>Industry</td>
+      <td>1</td>
+      <td>0</td>
+      <td>2023-04-18</td>
+      <td>Oncology</td>
+    </tr>
+  </tbody>
+</table></div></div>
+
+<div class="card"><h2>Trials started per year, by phase</h2>
+<p class="note">The current and next year are incomplete: they include planned starts,
+and trials are often registered after they begin.</p>
+<div style="height:420px; width:100%;">                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-4.1.1.min.js" integrity="sha256-O24V1F27f8pb0glCkelh3cVHLNiHAJ5gCaVtq2aNch8=" crossorigin="anonymous"></script>                <div id="7a3c3ebb-e827-42a7-9d1e-6e276f2e94ce" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("7a3c3ebb-e827-42a7-9d1e-6e276f2e94ce")) {                    Plotly.newPlot(                        "7a3c3ebb-e827-42a7-9d1e-6e276f2e94ce",                        [{"hovertemplate":"phase=No phase (device\u002fother)\u003cbr\u003eStart year=%{x}\u003cbr\u003eTrials=%{y}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"No phase (device\u002fother)","marker":{"color":"#636efa","pattern":{"shape":""}},"name":"No phase (device\u002fother)","orientation":"v","showlegend":true,"textposition":"auto","x":{"dtype":"i2","bdata":"3wfgB+EH4gfjB+QH5QfmB+cH6AfpB+oH"},"xaxis":"x","y":{"dtype":"i1","bdata":"KSE2MS8sPzg1MTkh"},"yaxis":"y","type":"bar"},{"hovertemplate":"phase=Phase 1\u003cbr\u003eStart year=%{x}\u003cbr\u003eTrials=%{y}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"Phase 1","marker":{"color":"#EF553B","pattern":{"shape":""}},"name":"Phase 1","orientation":"v","showlegend":true,"textposition":"auto","x":{"dtype":"i2","bdata":"3wfgB+EH4gfjB+QH5QfmB+cH6AfpB+oH"},"xaxis":"x","y":{"dtype":"i1","bdata":"BgYDAQICAQIDAgQB"},"yaxis":"y","type":"bar"},{"hovertemplate":"phase=Phase 1\u002f2\u003cbr\u003eStart year=%{x}\u003cbr\u003eTrials=%{y}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"Phase 1\u002f2","marker":{"color":"#00cc96","pattern":{"shape":""}},"name":"Phase 1\u002f2","orientation":"v","showlegend":true,"textposition":"auto","x":{"dtype":"i2","bdata":"3wfgB+EH4wfkB+UH5gfnB+gH6QfqBw=="},"xaxis":"x","y":{"dtype":"i1","bdata":"AgEDAQQEBAUFCAI="},"yaxis":"y","type":"bar"},{"hovertemplate":"phase=Phase 2\u003cbr\u003eStart year=%{x}\u003cbr\u003eTrials=%{y}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"Phase 2","marker":{"color":"#ab63fa","pattern":{"shape":""}},"name":"Phase 2","orientation":"v","showlegend":true,"textposition":"auto","x":{"dtype":"i2","bdata":"3wfgB+EH4gfjB+QH5QfmB+cH6AfpB+oH"},"xaxis":"x","y":{"dtype":"i1","bdata":"EQoPDxMNDA0JEAkJ"},"yaxis":"y","type":"bar"},{"hovertemplate":"phase=Phase 2\u002f3\u003cbr\u003eStart year=%{x}\u003cbr\u003eTrials=%{y}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"Phase 2\u002f3","marker":{"color":"#FFA15A","pattern":{"shape":""}},"name":"Phase 2\u002f3","orientation":"v","showlegend":true,"textposition":"auto","x":{"dtype":"i2","bdata":"3wfgB+IH4wfkB+UH5gfnB+gH6QfqBw=="},"xaxis":"x","y":{"dtype":"i1","bdata":"AwIBAQIEAgQBBAE="},"yaxis":"y","type":"bar"},{"hovertemplate":"phase=Phase 3\u003cbr\u003eStart year=%{x}\u003cbr\u003eTrials=%{y}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"Phase 3","marker":{"color":"#19d3f3","pattern":{"shape":""}},"name":"Phase 3","orientation":"v","showlegend":true,"textposition":"auto","x":{"dtype":"i2","bdata":"3wfgB+EH4gfjB+QH5QfmB+cH6AfpB+oH6wc="},"xaxis":"x","y":{"dtype":"i1","bdata":"MSwuMi8gNCIpIy0RAg=="},"yaxis":"y","type":"bar"},{"hovertemplate":"phase=Phase 4\u003cbr\u003eStart year=%{x}\u003cbr\u003eTrials=%{y}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"Phase 4","marker":{"color":"#FF6692","pattern":{"shape":""}},"name":"Phase 4","orientation":"v","showlegend":true,"textposition":"auto","x":{"dtype":"i2","bdata":"3wfgB+EH4gfjB+QH5QfnB+gH6QfqBw=="},"xaxis":"x","y":{"dtype":"i1","bdata":"BgoGAgIDAwMCAgM="},"yaxis":"y","type":"bar"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"rgb(36,36,36)"},"error_y":{"color":"rgb(36,36,36)"},"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"rgb(36,36,36)","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"rgb(36,36,36)"},"baxis":{"endlinecolor":"rgb(36,36,36)","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"rgb(36,36,36)"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"histogram2d"}],"histogram":[{"marker":{"line":{"color":"white","width":0.6}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattergeo"}],"scattergl":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterpolar"}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"rgb(237,237,237)"},"line":{"color":"white"}},"header":{"fill":{"color":"rgb(217,217,217)"},"line":{"color":"white"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"colorscale":{"diverging":[[0.0,"rgb(103,0,31)"],[0.1,"rgb(178,24,43)"],[0.2,"rgb(214,96,77)"],[0.3,"rgb(244,165,130)"],[0.4,"rgb(253,219,199)"],[0.5,"rgb(247,247,247)"],[0.6,"rgb(209,229,240)"],[0.7,"rgb(146,197,222)"],[0.8,"rgb(67,147,195)"],[0.9,"rgb(33,102,172)"],[1.0,"rgb(5,48,97)"]],"sequential":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"sequentialminus":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]]},"colorway":["#1F77B4","#FF7F0E","#2CA02C","#D62728","#9467BD","#8C564B","#E377C2","#7F7F7F","#BCBD22","#17BECF"],"font":{"color":"rgb(36,36,36)"},"geo":{"bgcolor":"white","lakecolor":"white","landcolor":"white","showlakes":true,"showland":true,"subunitcolor":"white"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"white","plot_bgcolor":"white","polar":{"angularaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"bgcolor":"white","radialaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"}},"scene":{"xaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"yaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"zaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"}},"shapedefaults":{"fillcolor":"black","line":{"width":0},"opacity":0.3},"ternary":{"aaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"baxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"bgcolor":"white","caxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"}},"title":{"x":0.05},"xaxis":{"automargin":true,"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside","title":{"standoff":15},"zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"yaxis":{"automargin":true,"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside","title":{"standoff":15},"zeroline":false,"zerolinecolor":"rgb(36,36,36)"}}},"xaxis":{"anchor":"y","domain":[0.0,1.0],"title":{"text":"Start year"}},"yaxis":{"anchor":"x","domain":[0.0,1.0],"title":{"text":"Trials"}},"legend":{"title":{"text":""},"tracegroupgap":0},"margin":{"t":10,"l":10,"r":10,"b":10},"barmode":"relative","height":420},                        {"responsive": true}                    )                };            </script>        </div></div>
+
+<div class="card"><h2>Most active sponsors</h2><div style="height:420px; width:100%;">                            <div id="0740c7ba-25d5-40a8-b607-4cb789e8516c" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("0740c7ba-25d5-40a8-b607-4cb789e8516c")) {                    Plotly.newPlot(                        "0740c7ba-25d5-40a8-b607-4cb789e8516c",                        [{"customdata":[[15,"Other \u002f not classified"],[10,"Other \u002f not classified"],[23,"Oncology"],[6,"Other \u002f not classified"],[4,"Other \u002f not classified"],[5,"Cardiovascular"],[10,"Oncology"]],"hovertemplate":"sponsor_type=Academic, hospital & other\u003cbr\u003etrials=%{x}\u003cbr\u003esponsor=%{y}\u003cbr\u003eactive_trials=%{customdata[0]}\u003cbr\u003emain_area=%{customdata[1]}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"Academic, hospital & other","marker":{"color":"#636efa","pattern":{"shape":""}},"name":"Academic, hospital & other","orientation":"h","showlegend":true,"textposition":"auto","x":{"dtype":"i1","bdata":"RjowJyYaEw=="},"xaxis":"x","y":["University College Dublin","University College Cork","RCSI","University of Dublin, Trinity College","University of Limerick","National University of Ireland, Galway, Ireland","Cancer Trials Ireland"],"yaxis":"y","type":"bar"},{"customdata":[[35,"Oncology"],[20,"Oncology"],[15,"Gastro & liver"],[7,"Oncology"],[2,"Respiratory"],[7,"Immunology"],[6,"Metabolic & endocrine"],[11,"Oncology"]],"hovertemplate":"sponsor_type=Industry\u003cbr\u003etrials=%{x}\u003cbr\u003esponsor=%{y}\u003cbr\u003eactive_trials=%{customdata[0]}\u003cbr\u003emain_area=%{customdata[1]}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"Industry","marker":{"color":"#EF553B","pattern":{"shape":""}},"name":"Industry","orientation":"h","showlegend":true,"textposition":"auto","x":{"dtype":"i1","bdata":"PC8oGhgUExA="},"xaxis":"x","y":["MSD","Bristol Myers Squibb","AbbVie","Roche","Vertex Pharmaceuticals Incorporated","Novartis","Novo Nordisk","AstraZeneca"],"yaxis":"y","type":"bar"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"rgb(36,36,36)"},"error_y":{"color":"rgb(36,36,36)"},"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"rgb(36,36,36)","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"rgb(36,36,36)"},"baxis":{"endlinecolor":"rgb(36,36,36)","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"rgb(36,36,36)"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"histogram2d"}],"histogram":[{"marker":{"line":{"color":"white","width":0.6}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattergeo"}],"scattergl":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterpolar"}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"rgb(237,237,237)"},"line":{"color":"white"}},"header":{"fill":{"color":"rgb(217,217,217)"},"line":{"color":"white"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"colorscale":{"diverging":[[0.0,"rgb(103,0,31)"],[0.1,"rgb(178,24,43)"],[0.2,"rgb(214,96,77)"],[0.3,"rgb(244,165,130)"],[0.4,"rgb(253,219,199)"],[0.5,"rgb(247,247,247)"],[0.6,"rgb(209,229,240)"],[0.7,"rgb(146,197,222)"],[0.8,"rgb(67,147,195)"],[0.9,"rgb(33,102,172)"],[1.0,"rgb(5,48,97)"]],"sequential":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"sequentialminus":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]]},"colorway":["#1F77B4","#FF7F0E","#2CA02C","#D62728","#9467BD","#8C564B","#E377C2","#7F7F7F","#BCBD22","#17BECF"],"font":{"color":"rgb(36,36,36)"},"geo":{"bgcolor":"white","lakecolor":"white","landcolor":"white","showlakes":true,"showland":true,"subunitcolor":"white"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"white","plot_bgcolor":"white","polar":{"angularaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"bgcolor":"white","radialaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"}},"scene":{"xaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"yaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"zaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"}},"shapedefaults":{"fillcolor":"black","line":{"width":0},"opacity":0.3},"ternary":{"aaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"baxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"bgcolor":"white","caxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"}},"title":{"x":0.05},"xaxis":{"automargin":true,"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside","title":{"standoff":15},"zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"yaxis":{"automargin":true,"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside","title":{"standoff":15},"zeroline":false,"zerolinecolor":"rgb(36,36,36)"}}},"xaxis":{"anchor":"y","domain":[0.0,1.0],"title":{"text":"trials"}},"yaxis":{"anchor":"x","domain":[0.0,1.0],"title":{"text":""},"categoryorder":"total ascending"},"legend":{"title":{"text":""},"tracegroupgap":0},"margin":{"t":10,"l":10,"r":10,"b":10},"barmode":"relative","height":420},                        {"responsive": true}                    )                };            </script>        </div></div>
+<div class="card"><h2>Therapeutic areas</h2>
+<p class="note">A trial can cover several areas, so the bars add up to more than the total.</p>
+<div style="height:420px; width:100%;">                            <div id="0ca99664-cf05-445d-9292-65d51e19b516" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("0ca99664-cf05-445d-9292-65d51e19b516")) {                    Plotly.newPlot(                        "0ca99664-cf05-445d-9292-65d51e19b516",                        [{"customdata":{"dtype":"f8","bdata":"AAAAAAAAO0AAAAAAAAAqQAAAAAAAACpAAAAAAAAAKEAAAAAAAAAoQAAAAAAAACZAAAAAAAAAJkAAAAAAAAAmQAAAAAAAACRAAAAAAAAAIkAAAAAAAAAiQAAAAAAAACBAAAAAAAAAFEAAAAAAAAAUQAAAAAAAABBA","shape":"15, 1"},"hovertemplate":"trials=%{x}\u003cbr\u003earea=%{y}\u003cbr\u003epct_of_trials=%{customdata[0]}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"","marker":{"color":"#636efa","pattern":{"shape":""}},"name":"","orientation":"h","showlegend":false,"textposition":"auto","x":{"dtype":"i2","bdata":"dQG1AK4AowCgAJsAmwCWAI8AfgB5AGsASgBHADQA"},"xaxis":"x","y":["Oncology","Respiratory","Metabolic & endocrine","Cardiovascular","Gastro & liver","Dermatology","Neurology","Renal & urology","Immunology","Congenital & genetic","Women's health","Haematology","Mental health","Musculoskeletal","Infectious disease"],"yaxis":"y","type":"bar"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"rgb(36,36,36)"},"error_y":{"color":"rgb(36,36,36)"},"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"rgb(36,36,36)","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"rgb(36,36,36)"},"baxis":{"endlinecolor":"rgb(36,36,36)","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"rgb(36,36,36)"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"histogram2d"}],"histogram":[{"marker":{"line":{"color":"white","width":0.6}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattergeo"}],"scattergl":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterpolar"}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"rgb(237,237,237)"},"line":{"color":"white"}},"header":{"fill":{"color":"rgb(217,217,217)"},"line":{"color":"white"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"colorscale":{"diverging":[[0.0,"rgb(103,0,31)"],[0.1,"rgb(178,24,43)"],[0.2,"rgb(214,96,77)"],[0.3,"rgb(244,165,130)"],[0.4,"rgb(253,219,199)"],[0.5,"rgb(247,247,247)"],[0.6,"rgb(209,229,240)"],[0.7,"rgb(146,197,222)"],[0.8,"rgb(67,147,195)"],[0.9,"rgb(33,102,172)"],[1.0,"rgb(5,48,97)"]],"sequential":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"sequentialminus":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]]},"colorway":["#1F77B4","#FF7F0E","#2CA02C","#D62728","#9467BD","#8C564B","#E377C2","#7F7F7F","#BCBD22","#17BECF"],"font":{"color":"rgb(36,36,36)"},"geo":{"bgcolor":"white","lakecolor":"white","landcolor":"white","showlakes":true,"showland":true,"subunitcolor":"white"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"white","plot_bgcolor":"white","polar":{"angularaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"bgcolor":"white","radialaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"}},"scene":{"xaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"yaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"zaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"}},"shapedefaults":{"fillcolor":"black","line":{"width":0},"opacity":0.3},"ternary":{"aaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"baxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"bgcolor":"white","caxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"}},"title":{"x":0.05},"xaxis":{"automargin":true,"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside","title":{"standoff":15},"zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"yaxis":{"automargin":true,"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside","title":{"standoff":15},"zeroline":false,"zerolinecolor":"rgb(36,36,36)"}}},"xaxis":{"anchor":"y","domain":[0.0,1.0],"title":{"text":"trials"}},"yaxis":{"anchor":"x","domain":[0.0,1.0],"title":{"text":""},"categoryorder":"total ascending"},"legend":{"tracegroupgap":0,"title":{"text":""}},"margin":{"t":10,"l":10,"r":10,"b":10},"barmode":"relative","height":420},                        {"responsive": true}                    )                };            </script>        </div></div>
+<div class="card"><h2>Busiest Irish sites</h2><div style="height:420px; width:100%;">                            <div id="42f02b84-e6e1-4760-a88a-2b6d06b06436" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("42f02b84-e6e1-4760-a88a-2b6d06b06436")) {                    Plotly.newPlot(                        "42f02b84-e6e1-4760-a88a-2b6d06b06436",                        [{"customdata":[["Dublin",110],["Dublin",100],["Dublin",80],["Cork",85],["Dublin",77],["Galway",77],["Dublin",39],["Cork",6],["Dublin",31],["Limerick",25],["Waterford",27],["Dublin",20],["Cork",23],["Dublin",8],["Dublin",11]],"hovertemplate":"trials=%{x}\u003cbr\u003esite=%{y}\u003cbr\u003ecity=%{customdata[0]}\u003cbr\u003eactive_trials=%{customdata[1]}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"","marker":{"color":"#636efa","pattern":{"shape":""}},"name":"","orientation":"h","showlegend":false,"textposition":"auto","x":{"dtype":"i2","bdata":"0AC\u002fALcAogCcAJYAUABFAD0AOgAzACQAIwAiABoA"},"xaxis":"x","y":["St James's Hospital","Beaumont Hospital","St Vincent's University Hospital","Cork University Hospital","Mater Misericordiae University Hospital","University Hospital Galway","Tallaght University Hospital","Atlantia Clinical Trials","Children's Health Ireland","University Hospital Limerick","University Hospital Waterford","Mater Private Hospital","Bon Secours Hospital","University College Dublin","Connolly Hospital Blanchardstown"],"yaxis":"y","type":"bar"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"rgb(36,36,36)"},"error_y":{"color":"rgb(36,36,36)"},"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"rgb(36,36,36)","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"rgb(36,36,36)"},"baxis":{"endlinecolor":"rgb(36,36,36)","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"rgb(36,36,36)"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"histogram2d"}],"histogram":[{"marker":{"line":{"color":"white","width":0.6}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattergeo"}],"scattergl":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterpolar"}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"rgb(237,237,237)"},"line":{"color":"white"}},"header":{"fill":{"color":"rgb(217,217,217)"},"line":{"color":"white"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"colorscale":{"diverging":[[0.0,"rgb(103,0,31)"],[0.1,"rgb(178,24,43)"],[0.2,"rgb(214,96,77)"],[0.3,"rgb(244,165,130)"],[0.4,"rgb(253,219,199)"],[0.5,"rgb(247,247,247)"],[0.6,"rgb(209,229,240)"],[0.7,"rgb(146,197,222)"],[0.8,"rgb(67,147,195)"],[0.9,"rgb(33,102,172)"],[1.0,"rgb(5,48,97)"]],"sequential":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"sequentialminus":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]]},"colorway":["#1F77B4","#FF7F0E","#2CA02C","#D62728","#9467BD","#8C564B","#E377C2","#7F7F7F","#BCBD22","#17BECF"],"font":{"color":"rgb(36,36,36)"},"geo":{"bgcolor":"white","lakecolor":"white","landcolor":"white","showlakes":true,"showland":true,"subunitcolor":"white"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"white","plot_bgcolor":"white","polar":{"angularaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"bgcolor":"white","radialaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"}},"scene":{"xaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"yaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"zaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"}},"shapedefaults":{"fillcolor":"black","line":{"width":0},"opacity":0.3},"ternary":{"aaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"baxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"bgcolor":"white","caxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"}},"title":{"x":0.05},"xaxis":{"automargin":true,"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside","title":{"standoff":15},"zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"yaxis":{"automargin":true,"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside","title":{"standoff":15},"zeroline":false,"zerolinecolor":"rgb(36,36,36)"}}},"xaxis":{"anchor":"y","domain":[0.0,1.0],"title":{"text":"trials"}},"yaxis":{"anchor":"x","domain":[0.0,1.0],"title":{"text":""},"categoryorder":"total ascending"},"legend":{"tracegroupgap":0,"title":{"text":""}},"margin":{"t":10,"l":10,"r":10,"b":10},"barmode":"relative","height":420},                        {"responsive": true}                    )                };            </script>        </div></div>
+
+<p class="note">Registry data is self-reported by sponsors. Statuses are often out of date.</p>
+</body></html>
