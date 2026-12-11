@@ -174,3 +174,54 @@ d) Trials by overall_status:
   top level → the CSVs never loaded → "Table ref_sponsor_aliases does not exist".
   Lesson: check the "loaded ..." lines print before trusting the run.
 - Typo: "conda active" instead of "conda activate".
+
+## Lab 5: Marts and the dashboard page
+
+### How it works
+- 03_marts.sql builds one small "mart" table per chart (mart_trials, mart_summary,
+  mart_yearly_phase, mart_sponsors, mart_areas, mart_sites, mart_hiring)
+- build_db.py exports every mart_ table to data/marts/*.csv with DuckDB's COPY
+  (the CSVs also open in Excel or Power BI)
+- src/make_dashboard.py reads the CSVs, draws Plotly charts and writes docs/index.html
+- Chart logic lives in SQL; Python only draws
+
+### Headline numbers (mart_summary)
+- 1,369 trials with an Irish site (2015 onwards)
+- 492 active right now
+- 444 sponsors in total, 220 with at least one active trial
+- 57% industry-sponsored, 43% universities, hospitals and networks
+
+### "Who's running trials now" (mart_hiring, top 5 by active trials)
+                        sponsor  active_trials  started_last_24m
+1                        MSD             35                 8
+2                       RCSI             23                18
+3       Bristol Myers Squibb             20                 7
+4  University College Dublin             15                12
+5                     AbbVie             15                 1
+
+### Reviewer check (5C)
+- Tiles match Lab 3 (1,369 / 492): ✓/✗
+- Per-year chart totals match Lab 3 exercise (e): ✓/✗
+- Top sponsors and sites match Lab 4: ✓/✗
+
+### New SQL ideas
+- count(*) FILTER (WHERE ...): several conditional counts in one query
+- mode(x): the most common value (a sponsor's usual type and main area)
+- HAVING: filters after GROUP BY (WHERE can't filter on a count)
+- current_date - INTERVAL 24 MONTH: a date window that moves with today
+- information_schema.tables: built-in list of all tables
+- COPY table TO 'file.csv' (HEADER): export a table straight to CSV
+- Site placeholders ("Research Site", "Novartis Investigative Site") removed with NOT ILIKE '%site'
+
+### New Python ideas
+- plotly.express: one line per interactive chart
+- fig.to_html(include_plotlyjs="cdn" only on the first chart) keeps the page small
+- f-string HTML: CSS braces must be doubled {{ }}
+
+### Bugs and lessons
+1. Typo t.tiles instead of t.title → "Table t does not have a column named tiles".
+2. Typo int_trials_areas instead of int_trial_areas → "table does not exist".
+3. Each SQL error stopped the file early, so later tables were never created and the
+   export didn't run. That's why mart_hiring and data/marts "didn't exist" too.
+   Lesson: fix the FIRST error, re-run, and read DuckDB's "Did you mean" hint.
+   Before running, search the file for table names (e.g. "int_") to catch typos.
