@@ -35,6 +35,15 @@ def main():
     areas = read("mart_areas").head(15)
     sites = read("mart_sites").head(15)
     hiring = read("mart_hiring")
+    
+    hiring = hiring.rename(columns={
+        "sponsor": "Sponsor",
+        "sponsor_type": "Type",
+        "active_trials": "Active trials",
+        "started_last_24m": "Started in last 24 months",
+        "latest_start": "Latest start",
+        "main_area": "Main area",
+    })
 
     fig_year = px.bar(yearly, x="start_year", y="trials", color="phase",
                       labels={"start_year": "Start year", "trials": "Trials"})
