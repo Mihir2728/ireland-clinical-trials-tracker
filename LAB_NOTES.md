@@ -225,3 +225,14 @@ d) Trials by overall_status:
    export didn't run. That's why mart_hiring and data/marts "didn't exist" too.
    Lesson: fix the FIRST error, re-run, and read DuckDB's "Did you mean" hint.
    Before running, search the file for table names (e.g. "int_") to catch typos.
+
+   ### Lab 5 review: therapeutic-area overcount
+- Women's health showed 121 trials. Query showed all 121 came from the broad MeSH
+  ancestor "Female Urogenital Diseases and Pregnancy Complications"; only 19 were true
+  pregnancy-complication trials.
+- Fix: reference/mesh_ignore.csv lists over-broad MeSH terms; int_trial_areas skips them.
+  Narrower terms (Pregnancy Complications, Urogenital Diseases) still map correctly.
+- After fix: Women's health ___ · Renal & urology ___
+- Congenital & genetic check: ____ (kept / ignored, because ____)
+- Lesson: contains-matching (ILIKE '%x%') can match umbrella terms that merely include
+  the word. Always check which raw values feed a category before trusting the chart.

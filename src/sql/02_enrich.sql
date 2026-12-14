@@ -19,7 +19,8 @@ CREATE OR REPLACE TABLE int_trial_areas AS
 SELECT DISTINCT m.nct_id, r.area, r.priority
 FROM raw_mesh m
 JOIN ref_therapeutic_areas r ON m.term ILIKE '%' || r.pattern || '%'
-WHERE m.nct_id IN (SELECT nct_id FROM stg_trials);
+WHERE m.nct_id IN (SELECT nct_id FROM stg_trials)
+    AND m.term NOT IN (SELECT term FROM ref_mesh_ignore);
 
 -- One primary area per trial: the matching area with the lowest priority number.
 CREATE OR REPLACE TABLE int_primary_area AS

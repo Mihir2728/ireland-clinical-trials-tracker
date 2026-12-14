@@ -21,17 +21,17 @@ Boehringer Ingelheim,Industry,5,4,2027-01-11,Respiratory
 Daiichi Sankyo,Industry,5,1,2025-12-03,Oncology
 NRG Oncology,"Academic, hospital & other",5,0,2024-12-12,Oncology
 GSK,Industry,4,3,2025-08-11,Oncology
-Stichting Hemato-Oncologie voor Volwassenen Nederland,"Academic, hospital & other",4,2,2025-08-05,Oncology
 Princess Maxima Center for Pediatric Oncology,"Academic, hospital & other",4,2,2025-10-01,Oncology
+Stichting Hemato-Oncologie voor Volwassenen Nederland,"Academic, hospital & other",4,2,2025-08-05,Oncology
 University of Limerick,"Academic, hospital & other",4,1,2026-02-09,Other / not classified
 argenx,Industry,4,1,2025-01-15,Haematology
 Mirati Therapeutics Inc.,Industry,4,1,2025-04-24,Oncology
 University of Birmingham,"Academic, hospital & other",4,0,2020-09-17,Oncology
 Johnson & Johnson,Industry,4,0,2024-04-18,Oncology
-Sanofi,Industry,4,0,2024-06-20,Immunology
-ETOP IBCSG Partners Foundation,"Academic, hospital & other",3,2,2026-01-12,Oncology
+Sanofi,Industry,4,0,2024-06-20,Metabolic & endocrine
 Boston Scientific,Industry,3,2,2026-07-07,Cardiovascular
 Alnylam Pharmaceuticals,Industry,3,2,2026-02-03,Cardiovascular
+ETOP IBCSG Partners Foundation,"Academic, hospital & other",3,2,2026-01-12,Oncology
 BeOne Medicines,Industry,3,1,2025-06-11,Oncology
 DBV Technologies,Industry,3,1,2025-06-24,Immunology
 "Endotronix, Inc.",Industry,3,0,2023-11-29,Cardiovascular
@@ -40,181 +40,181 @@ Amgen,Industry,3,0,2024-06-05,Oncology
 "Astellas Pharma Global Development, Inc.",Industry,3,0,2024-01-16,Oncology
 SparingVision,Industry,2,2,2026-09-11,Ophthalmology
 "University Hospital, Antwerp","Academic, hospital & other",2,2,2026-06-01,Oncology
-Sligo General Hospital,"Academic, hospital & other",2,2,2026-04-01,Dermatology
-"Relay Therapeutics, Inc.",Industry,2,2,2025-08-26,Haematology
 "St. James's Hospital, Ireland","Academic, hospital & other",2,2,2026-01-14,Oncology
+"Relay Therapeutics, Inc.",Industry,2,2,2025-08-26,Oncology
+Sligo General Hospital,"Academic, hospital & other",2,2,2026-04-01,Dermatology
 Abbott,Industry,2,2,2026-03-31,Cardiovascular
+German CLL Study Group,"Academic, hospital & other",2,1,2026-06-18,Oncology
 UNICANCER,"Academic, hospital & other",2,1,2026-06-26,Oncology
 Vertex,Industry,2,1,2025-09-30,Respiratory
-German CLL Study Group,"Academic, hospital & other",2,1,2026-06-18,Oncology
 European Myeloma Network B.V.,"Academic, hospital & other",2,1,2025-12-23,Oncology
 "Eidos Therapeutics, a BridgeBio company",Industry,2,1,2025-05-12,Cardiovascular
-"Mercator MedSystems, Inc.",Industry,2,0,2022-08-08,Cardiovascular
-Australian and New Zealand Intensive Care Research Centre,"Academic, hospital & other",2,0,2021-10-26,Infectious disease
 ProVerum Medical,Industry,2,0,2024-03-06,Renal & urology
+Australian and New Zealand Intensive Care Research Centre,"Academic, hospital & other",2,0,2021-10-26,Neurology
+"Mercator MedSystems, Inc.",Industry,2,0,2022-08-08,Cardiovascular
 European Organisation for Research and Treatment of Cancer - EORTC,"Academic, hospital & other",2,0,2023-12-15,Oncology
-Leiden University Medical Center,"Academic, hospital & other",2,0,2024-03-11,Oncology
-"Travere Therapeutics, Inc.",Industry,2,0,2024-04-30,Neurology
-"Seagen, a wholly owned subsidiary of Pfizer",Industry,2,0,2023-09-22,Oncology
-Ascendis Pharma A/S,Industry,2,0,2024-12-10,Musculoskeletal
-Imperial College London,"Academic, hospital & other",2,0,2023-10-18,Metabolic & endocrine
-Ascendis Pharma Growth Disorders A/S,Industry,2,0,2024-07-26,Musculoskeletal
 Bayer,Industry,2,0,2022-10-14,Oncology
-ViiV Healthcare,Industry,2,0,2024-02-21,Immunology
+Imperial College London,"Academic, hospital & other",2,0,2023-10-18,Immunology
+University of Ulster,"Academic, hospital & other",2,0,2022-02-08,Cardiovascular
+"Seagen, a wholly owned subsidiary of Pfizer",Industry,2,0,2023-09-22,Oncology
+"Travere Therapeutics, Inc.",Industry,2,0,2024-04-30,Neurology
+Ascendis Pharma A/S,Industry,2,0,2024-12-10,Musculoskeletal
+Ascendis Pharma Growth Disorders A/S,Industry,2,0,2024-07-26,Musculoskeletal
+Leiden University Medical Center,"Academic, hospital & other",2,0,2024-03-11,Renal & urology
 "Loxo Oncology, Inc.",Industry,2,0,2021-09-20,Oncology
+ViiV Healthcare,Industry,2,0,2024-02-21,Immunology
 "University College, London","Academic, hospital & other",2,0,2022-04-14,Oncology
-University of Ulster,"Academic, hospital & other",2,0,2022-02-08,Mental health
 The Rotunda Hospital,"Academic, hospital & other",1,2,2025-08-01,Other / not classified
-CSL Behring,Industry,1,1,2026-01-22,Haematology
-Galimedix Therapeutics Inc,Industry,1,1,2025-01-10,Ophthalmology
-"K-Group, Beta, Inc., a wholly owned subsidiary of Zentalis Pharmaceuticals, Inc",Industry,1,1,2026-04-17,Oncology
-Zydus Therapeutics Inc.,Industry,1,1,2025-09-17,Neurology
-"Revolution Medicines, Inc.",Industry,1,1,2025-05-06,Oncology
-CatalYm GmbH,Industry,1,1,2026-04-16,Oncology
+Mater Misericordiae University Hospital,"Academic, hospital & other",1,1,2025-08-01,Other / not classified
+Immunovant Sciences GmbH,Industry,1,1,2025-03-18,Neurology
 Immutep S.A.S.,Industry,1,1,2025-03-21,Oncology
 Biogen,Industry,1,1,2025-06-09,Neurology
-Mater Misericordiae University Hospital,"Academic, hospital & other",1,1,2025-08-01,Other / not classified
 Sitryx Therapeutics Ltd,Industry,1,1,2025-02-26,Other / not classified
 Feeltect Limited,Industry,1,1,2026-01-15,Cardiovascular
-Immunovant Sciences GmbH,Industry,1,1,2025-03-18,Neurology
+The Humanix,Industry,1,1,2026-11-01,Neurology
+"Revolution Medicines, Inc.",Industry,1,1,2025-05-06,Oncology
+CSL Behring,Industry,1,1,2026-01-22,Haematology
+"Luminate Medical, Inc.",Industry,1,1,2025-10-03,Other / not classified
+"K-Group, Beta, Inc., a wholly owned subsidiary of Zentalis Pharmaceuticals, Inc",Industry,1,1,2026-04-17,Oncology
+CatalYm GmbH,Industry,1,1,2026-04-16,Oncology
+Zydus Therapeutics Inc.,Industry,1,1,2025-09-17,Neurology
+Ottimo Pharma Limited,Industry,1,1,2025-12-17,Other / not classified
+Zymeworks BC Inc.,Industry,1,1,2025-10-21,Oncology
 Grifols Therapeutics LLC,Industry,1,1,2026-05-05,Respiratory
-Kerry Group P.L.C,Industry,1,1,2025-07-15,Neurology
-Cybin IRL Limited,Industry,1,1,2025-12-10,Mental health
-"Queen's University, Belfast","Academic, hospital & other",1,1,2026-10-01,Other / not classified
-Finzelberg GmbH & Co. KG,Industry,1,1,2026-11-01,Other / not classified
-University College Hospital Galway,"Academic, hospital & other",1,1,2025-11-18,Other / not classified
-Elisabetta Brigo,"Academic, hospital & other",1,1,2026-05-07,Musculoskeletal
-Mediar Therapeutics,Industry,1,1,2025-05-05,Respiratory
-Neuravi Limited,Industry,1,1,2026-02-02,Cardiovascular
-Bicara Therapeutics,Industry,1,1,2025-01-28,Oncology
-Upstream Bio Inc.,Industry,1,1,2025-07-02,Infectious disease
-"Vega Therapeutics, Inc",Industry,1,1,2025-10-15,Haematology
-Danish Multiple Sclerosis Hospitals,"Academic, hospital & other",1,1,2026-02-01,Neurology
-University of Calgary,"Academic, hospital & other",1,1,2026-06-04,Haematology
-"Agios Pharmaceuticals, Inc.",Industry,1,1,2025-05-01,Haematology
-Beaumont Hospital,"Academic, hospital & other",1,1,2025-12-01,Respiratory
-"Intervene, Inc.",Industry,1,1,2025-07-02,Cardiovascular
-"Crescent Biopharma, Inc.",Industry,1,1,2026-02-17,Oncology
+Prilenia,Industry,1,1,2026-02-01,Neurology
+Pharvaris Netherlands B.V.,Industry,1,1,2025-02-01,Cardiovascular
+Galimedix Therapeutics Inc,Industry,1,1,2025-01-10,Ophthalmology
+"Disc Medicine, Inc",Industry,1,1,2025-04-04,Metabolic & endocrine
 Chr Hansen - part of Novonesis,Industry,1,1,2026-03-18,Other / not classified
 "Olema Oncology, Inc.",Industry,1,1,2024-12-16,Oncology
+"National Maternity Hospital, Ireland","Academic, hospital & other",1,1,2025-11-07,Renal & urology
+Alfasigma S.p.A.,Industry,1,1,2025-09-29,Gastro & liver
+University of Pittsburgh,"Academic, hospital & other",1,1,2025-08-28,Neurology
 Instituto de Investigación Sanitaria de la Fundación Jiménez Díaz,"Academic, hospital & other",1,1,2026-09-02,Cardiovascular
-"University Hospital, Basel, Switzerland","Academic, hospital & other",1,1,2026-01-01,Oncology
 Technical University of Munich,"Academic, hospital & other",1,1,2026-05-04,Other / not classified
 Repertoire Immune Medicines,Industry,1,1,2025-12-12,Other / not classified
-University of Pittsburgh,"Academic, hospital & other",1,1,2025-08-28,Neurology
-Alfasigma S.p.A.,Industry,1,1,2025-09-29,Gastro & liver
-"National Maternity Hospital, Ireland","Academic, hospital & other",1,1,2025-11-07,Renal & urology
-"Disc Medicine, Inc",Industry,1,1,2025-04-04,Metabolic & endocrine
-Rousselot BVBA,Industry,1,1,2026-03-25,Other / not classified
-Zymeworks BC Inc.,Industry,1,1,2025-10-21,Oncology
-Terremoto Biosciences Inc.,Industry,1,1,2025-09-23,Oncology
-Pharvaris Netherlands B.V.,Industry,1,1,2025-02-01,Cardiovascular
+"University Hospital, Basel, Switzerland","Academic, hospital & other",1,1,2026-01-01,Oncology
+"Queen's University, Belfast","Academic, hospital & other",1,1,2026-10-01,Other / not classified
+Elisabetta Brigo,"Academic, hospital & other",1,1,2026-05-07,Musculoskeletal
+Swedish Orphan Biovitrum,Industry,1,1,2025-05-21,Haematology
+"Nimbus Wadjet, Inc.",Industry,1,1,2025-03-31,Metabolic & endocrine
+Cappagh National Orthopaedic Hospital,"Academic, hospital & other",1,1,2026-01-29,Musculoskeletal
+Aslam Alkadhimi,"Academic, hospital & other",1,1,2026-03-01,Dental & oral
+Generate Biomedicines,Industry,1,1,2026-01-20,Immunology
+Robert Olson,"Academic, hospital & other",1,1,2025-04-16,Other / not classified
+Upstream Bio Inc.,Industry,1,1,2025-07-02,Infectious disease
+Beaumont Hospital,"Academic, hospital & other",1,1,2025-12-01,Respiratory
+Cybin IRL Limited,Industry,1,1,2025-12-10,Mental health
+"Vega Therapeutics, Inc",Industry,1,1,2025-10-15,Haematology
+"Intervene, Inc.",Industry,1,1,2025-07-02,Cardiovascular
+Neuravi Limited,Industry,1,1,2026-02-02,Cardiovascular
+University Hospital Galway,"Academic, hospital & other",1,1,2025-11-18,Cardiovascular
+Finzelberg GmbH & Co. KG,Industry,1,1,2026-11-01,Other / not classified
+"Agios Pharmaceuticals, Inc.",Industry,1,1,2025-05-01,Haematology
+Kerry Group P.L.C,Industry,1,1,2025-07-15,Neurology
+Danish Multiple Sclerosis Hospitals,"Academic, hospital & other",1,1,2026-02-01,Neurology
+"Crescent Biopharma, Inc.",Industry,1,1,2026-02-17,Oncology
+University of Calgary,"Academic, hospital & other",1,1,2026-06-04,Haematology
+Bicara Therapeutics,Industry,1,1,2025-01-28,Oncology
+Mediar Therapeutics,Industry,1,1,2025-05-05,Respiratory
 Pfizer,Industry,1,1,2025-01-06,Oncology
 Amazentis SA,Industry,1,1,2025-12-10,Other / not classified
-The Humanix,Industry,1,1,2026-11-01,Neurology
-"Luminate Medical, Inc.",Industry,1,1,2025-10-03,Other / not classified
-Ottimo Pharma Limited,Industry,1,1,2025-12-17,Other / not classified
-Generate Biomedicines,Industry,1,1,2026-01-20,Immunology
-Aslam Alkadhimi,"Academic, hospital & other",1,1,2026-03-01,Dental & oral
-Swedish Orphan Biovitrum,Industry,1,1,2025-05-21,Haematology
-Robert Olson,"Academic, hospital & other",1,1,2025-04-16,Other / not classified
-"Nimbus Wadjet, Inc.",Industry,1,1,2025-03-31,Metabolic & endocrine
-Prilenia,Industry,1,1,2026-02-01,Neurology
-Cappagh National Orthopaedic Hospital,"Academic, hospital & other",1,1,2026-01-29,Musculoskeletal
-Centre Leon Berard,"Academic, hospital & other",1,0,2015-06-02,Other / not classified
-"Verastem, Inc.",Industry,1,0,2024-03-18,Other / not classified
-Abivax S.A.,Industry,1,0,2023-01-25,Gastro & liver
-H. Lundbeck A/S,Industry,1,0,2022-12-19,Metabolic & endocrine
+Rousselot BVBA,Industry,1,1,2026-03-25,Other / not classified
+Terremoto Biosciences Inc.,Industry,1,1,2025-09-23,Oncology
 Saint John of God Intellectual Disability Services - Dublin South East,"Academic, hospital & other",1,0,2024-10-01,Neurology
-"Zogenix, Inc.",Industry,1,0,2022-03-08,Neurology
-Hidde van der Ploeg,"Academic, hospital & other",1,0,2024-12-01,Other / not classified
-Ottawa Hospital Research Institute,"Academic, hospital & other",1,0,2021-02-10,Cardiovascular
 Institut de Recherches Internationales Servier,"Academic, hospital & other",1,0,2019-03-21,Oncology
-"Iambic Therapeutics, Inc",Industry,1,0,2024-03-25,Oncology
-National Cancer Institute (NCI),"Academic, hospital & other",1,0,2015-11-10,Oncology
+H. Lundbeck A/S,Industry,1,0,2022-12-19,Metabolic & endocrine
+Centre Leon Berard,"Academic, hospital & other",1,0,2015-06-02,Other / not classified
+"Zogenix, Inc.",Industry,1,0,2022-03-08,Neurology
 "Vedanta Biosciences, Inc.",Industry,1,0,2024-05-20,Infectious disease
+"Verastem, Inc.",Industry,1,0,2024-03-18,Other / not classified
+Ottawa Hospital Research Institute,"Academic, hospital & other",1,0,2021-02-10,Cardiovascular
+Abivax S.A.,Industry,1,0,2023-01-25,Gastro & liver
+National Cancer Institute (NCI),"Academic, hospital & other",1,0,2015-11-10,Oncology
+Hidde van der Ploeg,"Academic, hospital & other",1,0,2024-12-01,Other / not classified
+"Iambic Therapeutics, Inc",Industry,1,0,2024-03-25,Oncology
 GBG Forschungs GmbH,"Academic, hospital & other",1,0,2020-10-28,Oncology
+King's College Hospital NHS Trust,"Academic, hospital & other",1,0,2021-04-16,Ophthalmology
+"Alpine Immune Sciences Inc, A Subsidiary of Vertex",Industry,1,0,2024-08-30,Immunology
+"Foundry Innovation & Research 1, Limited (FIRE1)",Industry,1,0,2019-11-22,Cardiovascular
+Melanoma and Skin Cancer Trials Limited,"Academic, hospital & other",1,0,2019-12-17,Oncology
+Mats Heyman,"Academic, hospital & other",1,0,2020-07-13,Oncology
+Actelion,Industry,1,0,2020-01-16,Respiratory
+University Hospitals of Derby and Burton NHS Foundation Trust,"Academic, hospital & other",1,0,2021-02-26,Oncology
+Merrion Fertility Clinic,"Academic, hospital & other",1,0,2024-01-01,Renal & urology
+"Ionis Pharmaceuticals, Inc.",Industry,1,0,2021-06-14,Neurology
+Genmab,Industry,1,0,2024-11-25,Oncology
+Blueprint Medicines Corporation,Industry,1,0,2021-11-30,Oncology
+"Gossamer Bio USA, Inc.",Industry,1,0,2024-09-03,Respiratory
 Inotrem,Industry,1,0,2019-11-13,Infectious disease
 Santhera Pharmaceuticals,Industry,1,0,2024-11-10,Neurology
-"Ionis Pharmaceuticals, Inc.",Industry,1,0,2021-06-14,Neurology
-"Foundry Innovation & Research 1, Limited (FIRE1)",Industry,1,0,2019-11-22,Cardiovascular
-King's College Hospital NHS Trust,"Academic, hospital & other",1,0,2021-04-16,Ophthalmology
 Exelixis,Industry,1,0,2018-06-10,Oncology
-Mats Heyman,"Academic, hospital & other",1,0,2020-07-13,Oncology
+Pendulum Therapeutics,Industry,1,0,2024-09-23,Metabolic & endocrine
+ECOG-ACRIN Cancer Research Group,"Academic, hospital & other",1,0,2020-09-15,Oncology
+COMPASS Pathways,Industry,1,0,2023-02-14,Mental health
+University Medical Center Nijmegen,"Academic, hospital & other",1,0,2020-03-01,Oncology
+PTC Therapeutics,Industry,1,0,2024-03-04,Neurology
 Washington University School of Medicine,"Academic, hospital & other",1,0,2021-12-22,Neurology
-Merrion Fertility Clinic,"Academic, hospital & other",1,0,2024-01-01,Renal & urology
-Beam Therapeutics Inc.,Industry,1,0,2024-06-19,Respiratory
-Karolinska University Hospital,"Academic, hospital & other",1,0,2020-11-27,Oncology
-Biotest,Industry,1,0,2023-09-09,Infectious disease
-The Netherlands Cancer Institute,"Academic, hospital & other",1,0,2020-01-01,Oncology
-Italfarmaco,Industry,1,0,2024-03-26,Oncology
-"Mount Sinai Hospital, Canada","Academic, hospital & other",1,0,2022-12-12,Cardiovascular
-University of Sydney,"Academic, hospital & other",1,0,2020-03-31,Oncology
-Synthekine,Industry,1,0,2022-01-25,Oncology
-Eisai Inc.,Industry,1,0,2020-03-23,Oncology
-British Columbia Cancer Agency,"Academic, hospital & other",1,0,2019-11-01,Oncology
-Alliance for Clinical Trials in Oncology,"Academic, hospital & other",1,0,2015-08-06,Oncology
-pharmaand GmbH,Industry,1,0,2018-05-14,Other / not classified
-"ReCor Medical, Inc.",Industry,1,0,2018-12-14,Cardiovascular
-UMC Utrecht,"Academic, hospital & other",1,0,2016-04-11,Infectious disease
-Associazione Italiana Ematologia Oncologia Pediatrica,"Academic, hospital & other",1,0,2019-10-09,Oncology
-"VisionCare, Inc.",Industry,1,0,2022-09-13,Ophthalmology
-Vastra Gotaland Region,"Academic, hospital & other",1,0,2022-09-19,Oncology
-Corcept Therapeutics,Industry,1,0,2022-11-15,Neurology
-OHB Neonatology Ltd.,Industry,1,0,2019-05-09,Respiratory
-Our Lady's Hospice and Care Services,"Academic, hospital & other",1,0,2024-08-19,Other / not classified
-UNEEG Medical A/S,Industry,1,0,2023-12-04,Neurology
-Beeline Medicines Corporation,Industry,1,0,2021-10-11,Immunology
-"Inhibrx Biosciences, Inc",Industry,1,0,2021-09-23,Other / not classified
-"University of Turin, Italy","Academic, hospital & other",1,0,2024-08-01,Respiratory
-Essilor International,Industry,1,0,2024-03-22,Ophthalmology
-"Day One Biopharmaceuticals, Inc.",Industry,1,0,2023-02-27,Other / not classified
 Erasmus University Rotterdam,"Academic, hospital & other",1,0,2024-10-04,Other / not classified
-Patrick Morris,"Academic, hospital & other",1,0,2022-03-01,Oncology
-"TWi Biotechnology, Inc.",Industry,1,0,2024-04-04,Dermatology
 QurAlis Corporation,Industry,1,0,2022-12-16,Neurology
+"Day One Biopharmaceuticals, Inc.",Industry,1,0,2023-02-27,Other / not classified
+Essilor International,Industry,1,0,2024-03-22,Ophthalmology
+"TWi Biotechnology, Inc.",Industry,1,0,2024-04-04,Dermatology
+UNEEG Medical A/S,Industry,1,0,2023-12-04,Neurology
 Xenon Pharmaceuticals Inc.,Industry,1,0,2023-04-25,Neurology
 Immunocore Ltd,Industry,1,0,2020-02-25,Other / not classified
-"Tesaro, Inc.",Industry,1,0,2016-07-11,Oncology
+Patrick Morris,"Academic, hospital & other",1,0,2022-03-01,Oncology
+"University of Turin, Italy","Academic, hospital & other",1,0,2024-08-01,Respiratory
+"Inhibrx Biosciences, Inc",Industry,1,0,2021-09-23,Other / not classified
+Our Lady's Hospice and Care Services,"Academic, hospital & other",1,0,2024-08-19,Other / not classified
 "Bold Therapeutics, Inc.",Industry,1,0,2020-08-28,Oncology
+OHB Neonatology Ltd.,Industry,1,0,2019-05-09,Respiratory
+"Tesaro, Inc.",Industry,1,0,2016-07-11,Oncology
+Beeline Medicines Corporation,Industry,1,0,2021-10-11,Immunology
+Beam Therapeutics Inc.,Industry,1,0,2024-06-19,Respiratory
+Eclipse Medical Ltd.,Industry,1,0,2020-11-17,Other / not classified
+Karolinska University Hospital,"Academic, hospital & other",1,0,2020-11-27,Oncology
+"ReCor Medical, Inc.",Industry,1,0,2018-12-14,Cardiovascular
+University of Sydney,"Academic, hospital & other",1,0,2020-03-31,Oncology
+"VisionCare, Inc.",Industry,1,0,2022-09-13,Ophthalmology
+Vastra Gotaland Region,"Academic, hospital & other",1,0,2022-09-19,Oncology
+Associazione Italiana Ematologia Oncologia Pediatrica,"Academic, hospital & other",1,0,2019-10-09,Oncology
+pharmaand GmbH,Industry,1,0,2018-05-14,Other / not classified
+Eisai Inc.,Industry,1,0,2020-03-23,Oncology
+Italfarmaco,Industry,1,0,2024-03-26,Oncology
+Corcept Therapeutics,Industry,1,0,2022-11-15,Neurology
+British Columbia Cancer Agency,"Academic, hospital & other",1,0,2019-11-01,Oncology
+Alliance for Clinical Trials in Oncology,"Academic, hospital & other",1,0,2015-08-06,Oncology
+Synthekine,Industry,1,0,2022-01-25,Oncology
+The Netherlands Cancer Institute,"Academic, hospital & other",1,0,2020-01-01,Oncology
+UMC Utrecht,"Academic, hospital & other",1,0,2016-04-11,Infectious disease
+Biotest,Industry,1,0,2023-09-09,Infectious disease
 "Institute of Cancer Research, United Kingdom","Academic, hospital & other",1,0,2022-09-09,Oncology
-Murdoch Childrens Research Institute,"Academic, hospital & other",1,0,2021-06-01,Infectious disease
-Karyopharm Therapeutics Inc,Industry,1,0,2023-04-18,Oncology
-Jazz Pharmaceuticals,Industry,1,0,2021-12-02,Oncology
-"Bioverativ, a Sanofi company",Industry,1,0,2021-02-23,Haematology
-"Greenwich LifeSciences, Inc.",Industry,1,0,2022-12-16,Oncology
 Region Skane,"Academic, hospital & other",1,0,2023-08-17,Neurology
 The Cleveland Clinic,"Academic, hospital & other",1,0,2024-07-11,Metabolic & endocrine
+Karyopharm Therapeutics Inc,Industry,1,0,2023-04-18,Oncology
+"Greenwich LifeSciences, Inc.",Industry,1,0,2022-12-16,Oncology
+"Bioverativ, a Sanofi company",Industry,1,0,2021-02-23,Haematology
 Savara Inc.,Industry,1,0,2021-05-19,Other / not classified
-Aarhus University Hospital Skejby,"Academic, hospital & other",1,0,2017-07-05,Cardiovascular
-Eclipse Medical Ltd.,Industry,1,0,2020-11-17,Other / not classified
-COMPASS Pathways,Industry,1,0,2023-02-14,Mental health
-PTC Therapeutics,Industry,1,0,2024-03-04,Neurology
-ECOG-ACRIN Cancer Research Group,"Academic, hospital & other",1,0,2020-09-15,Oncology
-Pendulum Therapeutics,Industry,1,0,2024-09-23,Metabolic & endocrine
-Genmab,Industry,1,0,2024-11-25,Oncology
-Melanoma and Skin Cancer Trials Limited,"Academic, hospital & other",1,0,2019-12-17,Oncology
-"Alpine Immune Sciences Inc, A Subsidiary of Vertex",Industry,1,0,2024-08-30,Immunology
-University Hospitals of Derby and Burton NHS Foundation Trust,"Academic, hospital & other",1,0,2021-02-26,Oncology
-"Gossamer Bio USA, Inc.",Industry,1,0,2024-09-03,Respiratory
-Blueprint Medicines Corporation,Industry,1,0,2021-11-30,Oncology
-University Medical Center Nijmegen,"Academic, hospital & other",1,0,2020-03-01,Oncology
-Actelion,Industry,1,0,2020-01-16,Respiratory
-"Alliance Foundation Trials, LLC.","Academic, hospital & other",1,0,2015-08-01,Oncology
-LEO Pharma,Industry,1,0,2024-06-10,Immunology
-Gilead Sciences,Industry,1,0,2022-12-12,Other / not classified
-"Medicenna Therapeutics, Inc.",Industry,1,0,2021-08-27,Oncology
-"Breast Cancer Trials, Australia and New Zealand","Academic, hospital & other",1,0,2017-08-21,Oncology
-NHS Greater Glasgow and Clyde,"Academic, hospital & other",1,0,2020-12-30,Cardiovascular
-Servier Affaires Médicales,Industry,1,0,2023-05-03,Oncology
-Academisch Medisch Centrum - Universiteit van Amsterdam (AMC-UvA),"Academic, hospital & other",1,0,2022-08-09,Respiratory
-"Cogent Biosciences, Inc.",Industry,1,0,2022-06-27,Oncology
-Population Health Research Institute,"Academic, hospital & other",1,0,2023-06-22,Cardiovascular
-Inmunova S.A.,"Academic, hospital & other",1,0,2024-10-05,Haematology
-University of Alberta,"Academic, hospital & other",1,0,2022-06-27,Renal & urology
-Dyne Therapeutics,Industry,1,0,2022-08-12,Neurology
-London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's,"Academic, hospital & other",1,0,2019-09-06,Oncology
-"TORL Biotherapeutics, LLC",Industry,1,0,2024-11-20,Oncology
-W.L.Gore & Associates,Industry,1,0,2022-10-25,Cardiovascular
-University Hospital Muenster,"Academic, hospital & other",1,0,2019-08-23,Oncology
 Summit Therapeutics,Industry,1,0,2023-10-26,Oncology
+Aarhus University Hospital Skejby,"Academic, hospital & other",1,0,2017-07-05,Cardiovascular
+Jazz Pharmaceuticals,Industry,1,0,2021-12-02,Oncology
+"Mount Sinai Hospital, Canada","Academic, hospital & other",1,0,2022-12-12,Cardiovascular
+Gilead Sciences,Industry,1,0,2022-12-12,Other / not classified
+Academisch Medisch Centrum - Universiteit van Amsterdam (AMC-UvA),"Academic, hospital & other",1,0,2022-08-09,Gastro & liver
+"Medicenna Therapeutics, Inc.",Industry,1,0,2021-08-27,Oncology
+NHS Greater Glasgow and Clyde,"Academic, hospital & other",1,0,2020-12-30,Cardiovascular
+Dyne Therapeutics,Industry,1,0,2022-08-12,Neurology
+Servier Affaires Médicales,Industry,1,0,2023-05-03,Oncology
+"Alliance Foundation Trials, LLC.","Academic, hospital & other",1,0,2015-08-01,Oncology
+Inmunova S.A.,"Academic, hospital & other",1,0,2024-10-05,Haematology
+London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's,"Academic, hospital & other",1,0,2019-09-06,Oncology
+LEO Pharma,Industry,1,0,2024-06-10,Immunology
+"Cogent Biosciences, Inc.",Industry,1,0,2022-06-27,Oncology
+University Hospital Muenster,"Academic, hospital & other",1,0,2019-08-23,Oncology
+Murdoch Childrens Research Institute,"Academic, hospital & other",1,0,2021-06-01,Infectious disease
+"Breast Cancer Trials, Australia and New Zealand","Academic, hospital & other",1,0,2017-08-21,Oncology
+W.L.Gore & Associates,Industry,1,0,2022-10-25,Cardiovascular
+Population Health Research Institute,"Academic, hospital & other",1,0,2023-06-22,Cardiovascular
+"TORL Biotherapeutics, LLC",Industry,1,0,2024-11-20,Oncology
+University of Alberta,"Academic, hospital & other",1,0,2022-06-27,Renal & urology
