@@ -236,3 +236,22 @@ d) Trials by overall_status:
 - Congenital & genetic check: ____ (kept / ignored, because ____)
 - Lesson: contains-matching (ILIKE '%x%') can match umbrella terms that merely include
   the word. Always check which raw values feed a category before trusting the chart.
+
+### Lab 6
+  - CTIS search results have no start date. Using decisionDateOverall (authorisation date) as a stand-in.
+  Trials usually start a few months after authorisation.
+  - First CTIS download stopped at 10,000 of 13,021 trials (page 100 of 131), so ~3,000
+  trials were never checked. Kept 388 Irish trials from the first 10,000.
+- Likely cause: a 10,000-result paging limit (common in search systems). Tested with
+  probe_ctis.py before fixing.
+- Lesson: compare "scanned" with the API's own totalRecords. A run can finish with
+  no error and still be incomplete.
+
+  ### CTIS status codes (decoded 14 Dec 2026)
+- Looked up one example trial per code on euclinicaltrials.eu, reading Ireland's row
+- 2 Authorised, recruitment pending · 3 Authorised, recruiting · 4 Ongoing, recruiting
+  · 5 Ongoing, recruitment ended · 6 Temporarily halted · 8 Ended · 11 Not authorised
+- Grouped to match ClinicalTrials.gov: 2–5 Active, 6 & 11 Stopped, 8 Completed
+- Caveat: CTIS "Ended" includes early terminations (example ended by "Sponsor Decision"),
+  so CTIS "Completed" is slightly overstated vs ClinicalTrials.gov
+- Based on one example per code; consistent with each trial's Irish status

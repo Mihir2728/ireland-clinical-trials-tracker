@@ -1,0 +1,8 @@
+code,status_text,status
+2,"Authorised, recruitment pending",Active
+3,"Authorised, recruiting",Active
+4,"Ongoing, recruiting",Active
+5,"Ongoing, recruitment ended",Active
+6,Temporarily halted,Stopped
+8,Ended,Completed
+11,Not authorised,Stopped
