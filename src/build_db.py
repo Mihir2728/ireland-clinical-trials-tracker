@@ -1,6 +1,7 @@
 """Flatten the raw ClinicalTrials.gov and CTIS downloads into DuckDB tables."""
 import gzip
 import json
+import re
 from pathlib import Path
 
 import duckdb
@@ -9,6 +10,7 @@ import pandas as pd
 RAW = Path("data/raw/ctgov_studies.jsonl.gz")
 CTIS_RAW = Path("data/raw/ctis_trials.jsonl.gz")
 DB = Path("data/trials.duckdb")
+EU_CT = re.compile(r"20\d{2}-5\d{5}-\d{2}(?:-\d{2})?")
 
 
 def read_studies(path):
@@ -26,9 +28,18 @@ def flatten(studies):
         sponsor = ps.get("sponsorCollaboratorsModule", {}).get("leadSponsor", {})
         design = ps.get("designModule", {})
         nct = ident.get("nctId")
+        ids = [s.get("id", "") for s in ident.get("secondaryIdInfos", [])]
+        ids.append(ident.get("orgStudyIdInfo", {}).get("id", ""))
+        eu_ct = None
+        for i in ids:
+            m = EU_CT.search(i or "")
+            if m:
+                eu_ct = m.group(0)
+                break
 
         trials.append({
             "nct_id": nct,
+            "eu_ct": eu_ct,
             "title": ident.get("briefTitle"),
             "overall_status": status.get("overallStatus"),
             "start_date": status.get("startDateStruct", {}).get("date"),
@@ -86,7 +97,7 @@ def flatten_ctis(path):
 
 
 COLUMNS = {
-    "raw_trials": ["nct_id", "title", "overall_status", "start_date", "study_type",
+    "raw_trials": ["nct_id", "eu_ct", "title", "overall_status", "start_date", "study_type",
                    "phases", "enrollment", "lead_sponsor", "sponsor_class"],
     "raw_sites": ["nct_id", "facility", "city", "country", "site_status"],
     "raw_mesh": ["nct_id", "term", "level"],

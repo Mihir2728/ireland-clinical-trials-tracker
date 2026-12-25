@@ -266,3 +266,15 @@ d) Trials by overall_status:
   ClinicalTrials.gov's lead-sponsor logic → Industry 399, Academic/other 103
 - Finding: CTIS is 79% industry vs 57% on ClinicalTrials.gov, because the
   EU CTR covers medicinal products only (no device/behavioural studies)
+
+  ## Lab 6: CTIS and merging registries
+### Lab 6F: merge via EU CT number
+- 254 of 3,172 ClinicalTrials.gov records list an EU CT number (regex 20YY-5NNNNN-NN)
+- Matched on the first 14 characters, because the -00/-01 suffix is often missing
+- NOT EXISTS, not NOT IN: most eu_key values are NULL, and NOT IN + NULL returns nothing
+- Duplicate found: NCT05665595 (KEYVIBE-010) matched two CTIS records,
+  2022-501417-31-00 (stopped) and -01 (resubmission, completed).
+  Fixed with QUALIFY: keep the latest submission per trial → 501 CTIS trials
+- Result: ClinicalTrials.gov only 1,151 · Both 218 · CTIS only 283
+- Caveats: "CTIS only" = not linked (the sponsor didn't cite the EU number), so true
+  overlap is larger; CTIS started in 2022, so compare since-2023 counts only
