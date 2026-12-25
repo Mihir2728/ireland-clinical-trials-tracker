@@ -255,3 +255,14 @@ d) Trials by overall_status:
 - Caveat: CTIS "Ended" includes early terminations (example ended by "Sponsor Decision"),
   so CTIS "Completed" is slightly overstated vs ClinicalTrials.gov
 - Based on one example per code; consistent with each trial's Irish status
+
+
+### Lab 6E checks (all passed)
+- Phases: 319/96/30/27/16/14 = 502, none unmapped
+- Status: Active 312, Completed 184, Stopped 6, no Unknown
+- Dates: none missing, 2022-04-27 to 2026-12-02 (CTIS only covers ~2022 onwards)
+- Sponsor type: multi-sponsor trials list several types joined by commas;
+  classified on the FIRST type (assumed primary sponsor) to match
+  ClinicalTrials.gov's lead-sponsor logic → Industry 399, Academic/other 103
+- Finding: CTIS is 79% industry vs 57% on ClinicalTrials.gov, because the
+  EU CTR covers medicinal products only (no device/behavioural studies)
