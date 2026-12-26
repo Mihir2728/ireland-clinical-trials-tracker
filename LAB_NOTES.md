@@ -278,3 +278,12 @@ d) Trials by overall_status:
 - Result: ClinicalTrials.gov only 1,151 · Both 218 · CTIS only 283
 - Caveats: "CTIS only" = not linked (the sponsor didn't cite the EU number), so true
   overlap is larger; CTIS started in 2022, so compare since-2023 counts only
+
+  ## Lab 7: Tests, publishing, refresh
+### 7A Tests
+- 8 pytest checks turn my manual count checks into code (counts, uniqueness,
+  status/phase mapping, merge integrity, marts exported)
+- Broke a test on purpose (1000 → 5000) to confirm it can fail
+### 7B Published
+- GitHub Pages from /docs on main: https://mihir2728.github.io/ireland-clinical-trials-tracker/
+
