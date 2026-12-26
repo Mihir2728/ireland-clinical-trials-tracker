@@ -35,6 +35,7 @@ def main():
     areas = read("mart_areas").head(15)
     sites = read("mart_sites").head(15)
     hiring = read("mart_hiring")
+    registry = read("mart_registry")
     
     hiring = hiring.rename(columns={
         "sponsor": "Sponsor",
@@ -51,6 +52,9 @@ def main():
                     hover_data=["active_trials", "main_area"])
     fig_area = hbar(areas, "trials", "area", hover_data=["pct_of_trials"])
     fig_site = hbar(sites, "trials", "site", hover_data=["city", "active_trials"])
+    fig_reg = hbar(registry, "trials_since_2023", "registry",
+                   hover_data=["trials", "active"],
+                   labels={"trials_since_2023": "Trials since 2023"})
 
     tiles = [
         (f"{s.trials:,.0f}", "trials with a site in Ireland"),
@@ -83,7 +87,8 @@ def main():
 <body>
 <h1>Ireland clinical trials tracker</h1>
 <p class="note">Interventional trials with at least one site in the Republic of Ireland,
-started 2015 or later. Source: ClinicalTrials.gov. Built {date.today():%d %B %Y}.</p>
+started 2015 or later. Sources: ClinicalTrials.gov and the EU CTIS register (registry
+comparison only). Built {date.today():%d %B %Y}.</p>
 
 <div class="tiles">{tiles_html}</div>
 
@@ -101,7 +106,11 @@ and trials are often registered after they begin.</p>
 <div class="card"><h2>Therapeutic areas</h2>
 <p class="note">A trial can cover several areas, so the bars add up to more than the total.</p>
 {chart(fig_area)}</div>
-<div class="card"><h2>Busiest Irish sites</h2>{chart(fig_site)}</div>
+<div class="card"><h2>Which registry are Irish trials on?</h2>
+<p class="note">Trials started (ClinicalTrials.gov) or authorised (CTIS) from 2023 onwards,
+since CTIS only began in 2022. Matched by EU CT number. "CTIS only" means the sponsor
+did not cite the EU number on ClinicalTrials.gov, so the real overlap is likely larger.</p>
+{chart(fig_reg)}</div>
 
 <p class="note">Registry data is self-reported by sponsors. Statuses are often out of date.</p>
 </body></html>"""
