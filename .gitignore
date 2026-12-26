@@ -224,3 +224,5 @@ __marimo__/
 
 data/raw/*.gz
 data/*.duckdb
+.pytest_cache/
+__pycache__/

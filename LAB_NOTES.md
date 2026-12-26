@@ -286,4 +286,7 @@ d) Trials by overall_status:
 - Broke a test on purpose (1000 → 5000) to confirm it can fail
 ### 7B Published
 - GitHub Pages from /docs on main: https://mihir2728.github.io/ireland-clinical-trials-tracker/
-
+### 7C Auto-refresh
+- GitHub Actions workflow runs every Monday: fetch → build → pytest → dashboard → push
+- Tests act as a gate: a failed check stops the run, so bad data is never published
+- Manual "Run workflow" button (workflow_dispatch) used to test it

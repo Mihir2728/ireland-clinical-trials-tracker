@@ -1,23 +1,23 @@
 sponsor,sponsor_type,trials,active_trials,main_area
-University College Dublin,"Academic, hospital & other",70,15,Other / not classified
-MSD,Industry,60,35,Oncology
-University College Cork,"Academic, hospital & other",58,10,Other / not classified
-RCSI,"Academic, hospital & other",48,23,Oncology
+University College Dublin,"Academic, hospital & other",71,16,Other / not classified
+MSD,Industry,60,34,Oncology
+University College Cork,"Academic, hospital & other",58,9,Other / not classified
+RCSI,"Academic, hospital & other",49,24,Oncology
 Bristol Myers Squibb,Industry,47,20,Oncology
-AbbVie,Industry,40,15,Gastro & liver
-Trinity College Dublin,"Academic, hospital & other",39,6,Other / not classified
-University of Limerick,"Academic, hospital & other",38,4,Other / not classified
+AbbVie,Industry,40,14,Gastro & liver
+Trinity College Dublin,"Academic, hospital & other",39,5,Other / not classified
+University of Limerick,"Academic, hospital & other",38,3,Other / not classified
 University of Galway,"Academic, hospital & other",29,7,Cardiovascular
-Roche,Industry,26,7,Oncology
+Roche,Industry,27,7,Oncology
 Vertex,Industry,24,2,Respiratory
-Novartis,Industry,20,7,Immunology
+Novartis,Industry,20,6,Immunology
 Novo Nordisk,Industry,19,6,Metabolic & endocrine
 Cancer Trials Ireland,"Academic, hospital & other",19,10,Oncology
 AstraZeneca,Industry,16,11,Oncology
 Incyte,Industry,14,6,Oncology
+Medtronic,Industry,12,7,Cardiovascular
 University Hospital Galway,"Academic, hospital & other",12,1,Cardiovascular
 Boehringer Ingelheim,Industry,12,5,Respiratory
-Medtronic,Industry,12,7,Cardiovascular
 Bayer,Industry,11,2,Oncology
 Eli Lilly,Industry,11,9,Oncology
 GSK,Industry,11,4,Oncology
@@ -27,418 +27,420 @@ Mater Misericordiae University Hospital,"Academic, hospital & other",9,1,Other /
 Amgen,Industry,8,3,Oncology
 Takeda,Industry,8,8,Haematology
 Gilead Sciences,Industry,8,1,Other / not classified
-Boston Scientific,Industry,7,3,Cardiovascular
-ETOP IBCSG Partners Foundation,"Academic, hospital & other",7,3,Oncology
+ETOP IBCSG Partners Foundation,"Academic, hospital & other",8,4,Oncology
 Dublin City University,"Academic, hospital & other",7,0,Oncology
 Sanofi,Industry,7,4,Metabolic & endocrine
-"The Adelaide and Meath Hospital, incorporating The National Children's Hospital","Academic, hospital & other",6,0,Renal & urology
+Boston Scientific,Industry,7,3,Cardiovascular
+Pfizer,Industry,6,2,Oncology
 "St Patrick's Hospital, Ireland","Academic, hospital & other",6,0,Mental health
 argenx,Industry,6,4,Haematology
-Cytokinetics,Industry,5,0,Neurology
+"The Adelaide and Meath Hospital, incorporating The National Children's Hospital","Academic, hospital & other",6,0,Renal & urology
 UCB Biopharma SRL,Industry,5,0,Neurology
-Beaumont Hospital,"Academic, hospital & other",5,1,Respiratory
-Coombe Women and Infants University Hospital,"Academic, hospital & other",5,0,Other / not classified
-dsm-firmenich Switzerland AG,Industry,5,0,Other / not classified
-NRG Oncology,"Academic, hospital & other",5,5,Oncology
-Johnson & Johnson,Industry,5,4,Oncology
-Pfizer,Industry,5,1,Oncology
-Atlantia Food Clinical Trials,Industry,5,0,Metabolic & endocrine
-Daiichi Sankyo,Industry,5,5,Oncology
 DBV Technologies,Industry,5,3,Immunology
-Cork University Hospital,"Academic, hospital & other",5,0,Immunology
+European Organisation for Research and Treatment of Cancer - EORTC,"Academic, hospital & other",5,4,Oncology
 Shire,Industry,5,0,Gastro & liver
+Beaumont Hospital,"Academic, hospital & other",5,1,Respiratory
+Cork University Hospital,"Academic, hospital & other",5,0,Immunology
+Cytokinetics,Industry,5,0,Neurology
+Coombe Women and Infants University Hospital,"Academic, hospital & other",5,0,Other / not classified
+Johnson & Johnson,Industry,5,4,Oncology
+Atlantia Food Clinical Trials,Industry,5,0,Metabolic & endocrine
+dsm-firmenich Switzerland AG,Industry,5,0,Other / not classified
+Daiichi Sankyo,Industry,5,5,Oncology
+NRG Oncology,"Academic, hospital & other",5,5,Oncology
+The Archer-Daniels-Midland Company,Industry,4,0,Mental health
+Lakefront Biotherapeutics NV,Industry,4,0,Respiratory
+Mirati Therapeutics Inc.,Industry,4,4,Oncology
+"University College, London","Academic, hospital & other",4,2,Oncology
+"Aimmune Therapeutics, Inc.",Industry,4,0,Immunology
+Chr Hansen,Industry,4,0,Other / not classified
+Princess Maxima Center for Pediatric Oncology,"Academic, hospital & other",4,4,Oncology
+Swedish Orphan Biovitrum,Industry,4,1,Haematology
+Alnylam Pharmaceuticals,Industry,4,4,Cardiovascular
+Stichting Hemato-Oncologie voor Volwassenen Nederland,"Academic, hospital & other",4,4,Oncology
 "Institute of Technology, Sligo","Academic, hospital & other",4,0,Cardiovascular
+Australian and New Zealand Intensive Care Research Centre,"Academic, hospital & other",4,2,Infectious disease
+COMPASS Pathways,Industry,4,1,Mental health
 Imperial College London,"Academic, hospital & other",4,2,Other / not classified
 Pharvaris Netherlands B.V.,Industry,4,1,Cardiovascular
-COMPASS Pathways,Industry,4,1,Mental health
-Stichting Hemato-Oncologie voor Volwassenen Nederland,"Academic, hospital & other",4,4,Oncology
-Princess Maxima Center for Pediatric Oncology,"Academic, hospital & other",4,4,Oncology
-Chr Hansen,Industry,4,0,Other / not classified
-"University College, London","Academic, hospital & other",4,2,Oncology
-The Archer-Daniels-Midland Company,Industry,4,0,Mental health
-Australian and New Zealand Intensive Care Research Centre,"Academic, hospital & other",4,2,Infectious disease
-Lakefront Biotherapeutics NV,Industry,4,0,Respiratory
+"Agios Pharmaceuticals, Inc.",Industry,4,2,Haematology
 "Endotronix, Inc.",Industry,4,3,Cardiovascular
-Mirati Therapeutics Inc.,Industry,4,4,Oncology
-Swedish Orphan Biovitrum,Industry,4,1,Haematology
 University of Birmingham,"Academic, hospital & other",4,4,Oncology
-"Aimmune Therapeutics, Inc.",Industry,4,0,Immunology
-University of Ulster,"Academic, hospital & other",3,2,Other / not classified
-Actelion,Industry,3,1,Respiratory
-Sharp HealthCare,"Academic, hospital & other",3,0,Renal & urology
-"Sports Surgery Clinic, Santry, Dublin","Academic, hospital & other",3,0,Other / not classified
-"Insel Gruppe AG, University Hospital Bern","Academic, hospital & other",3,0,Other / not classified
-"Seagen, a wholly owned subsidiary of Pfizer",Industry,3,2,Oncology
 GlycoMimetics Incorporated,Industry,3,0,Oncology
-Givaudan France Naturals,Industry,3,0,Other / not classified
 German CLL Study Group,"Academic, hospital & other",3,2,Oncology
+Alfasigma S.p.A.,Industry,3,1,Gastro & liver
+Ascendis Pharma A/S,Industry,3,2,Musculoskeletal
+"Seagen, a wholly owned subsidiary of Pfizer",Industry,3,2,Oncology
+Givaudan France Naturals,Industry,3,0,Other / not classified
+South East Technological University,"Academic, hospital & other",3,0,Mental health
+"Allotex, Inc.",Industry,3,0,Ophthalmology
+Abbott,Industry,3,2,Cardiovascular
+ViiV Healthcare,Industry,3,2,Immunology
+DePuy Orthopaedics,Industry,3,3,Musculoskeletal
+"Astellas Pharma Global Development, Inc.",Industry,3,2,Oncology
+"Western Vascular Institute, Ireland","Academic, hospital & other",3,0,Cardiovascular
 Neurovalens Ltd.,Industry,3,0,Metabolic & endocrine
 Neuromod Devices Ltd.,Industry,3,0,Neurology
-Alfasigma S.p.A.,Industry,3,1,Gastro & liver
-Eisai Inc.,Industry,3,1,Oncology
-Ascendis Pharma A/S,Industry,3,2,Musculoskeletal
 University of Calgary,"Academic, hospital & other",3,1,Haematology
-"Queen's University, Belfast","Academic, hospital & other",3,1,Other / not classified
-"Agios Pharmaceuticals, Inc.",Industry,3,1,Haematology
-BeOne Medicines,Industry,3,3,Oncology
-pharmaand GmbH,Industry,3,1,Other / not classified
-Ascendis Pharma Growth Disorders A/S,Industry,3,2,Musculoskeletal
-Abbott,Industry,3,2,Cardiovascular
-Alnylam Pharmaceuticals,Industry,3,3,Cardiovascular
-"Astellas Pharma Global Development, Inc.",Industry,3,3,Oncology
-DePuy Orthopaedics,Industry,3,3,Musculoskeletal
-PrecisionBiotics Group Ltd.,Industry,3,0,Neurology
-"Orion Corporation, Orion Pharma",Industry,3,0,Neurology
-"Eidos Therapeutics, a BridgeBio company",Industry,3,2,Cardiovascular
-The Rotunda Hospital,"Academic, hospital & other",3,1,Other / not classified
 "Bioverativ, a Sanofi company",Industry,3,1,Haematology
-European Organisation for Research and Treatment of Cancer - EORTC,"Academic, hospital & other",3,2,Oncology
-"Allotex, Inc.",Industry,3,0,Ophthalmology
-"Western Vascular Institute, Ireland","Academic, hospital & other",3,0,Cardiovascular
-ViiV Healthcare,Industry,3,2,Immunology
-South East Technological University,"Academic, hospital & other",3,0,Mental health
-Unilever R&D,Industry,2,0,Other / not classified
-Arrowhead Pharmaceuticals,Industry,2,0,Respiratory
-University Hospital of Limerick,"Academic, hospital & other",2,0,Cardiovascular
-Pendulum Therapeutics,Industry,2,1,Metabolic & endocrine
-BioGaia AB,Industry,2,0,Congenital & genetic
+"Eidos Therapeutics, a BridgeBio company",Industry,3,2,Cardiovascular
+European Myeloma Network B.V.,"Academic, hospital & other",3,3,Oncology
+Eisai Inc.,Industry,3,1,Oncology
+Summit Therapeutics,Industry,3,3,Oncology
+The Rotunda Hospital,"Academic, hospital & other",3,1,Other / not classified
+Ascendis Pharma Growth Disorders A/S,Industry,3,2,Musculoskeletal
+"Queen's University, Belfast","Academic, hospital & other",3,1,Other / not classified
+BeOne Medicines,Industry,3,3,Oncology
+"Sports Surgery Clinic, Santry, Dublin","Academic, hospital & other",3,0,Other / not classified
+pharmaand GmbH,Industry,3,1,Other / not classified
+"Orion Corporation, Orion Pharma",Industry,3,0,Neurology
+University of Ulster,"Academic, hospital & other",3,1,Other / not classified
+"Insel Gruppe AG, University Hospital Bern","Academic, hospital & other",3,0,Other / not classified
+Actelion,Industry,3,1,Respiratory
+PrecisionBiotics Group Ltd.,Industry,3,0,Neurology
+Sharp HealthCare,"Academic, hospital & other",3,0,Renal & urology
 Xenon Pharmaceuticals Inc.,Industry,2,1,Neurology
-"Sarepta Therapeutics, Inc.",Industry,2,0,Neurology
-"Travere Therapeutics, Inc.",Industry,2,2,Neurology
-UNICANCER,"Academic, hospital & other",2,2,Oncology
-"Disc Medicine, Inc",Industry,2,1,Metabolic & endocrine
-Tallaght University Hospital,"Academic, hospital & other",2,0,Gastro & liver
-patientMpower Ltd.,Industry,2,0,Respiratory
 University of Pittsburgh,"Academic, hospital & other",2,1,Neurology
-Kaleido Biosciences,Industry,2,0,Other / not classified
+Kaleido Biosciences,Industry,2,0,Gastro & liver
 "Relay Therapeutics, Inc.",Industry,2,2,Haematology
-"National University of Ireland, Maynooth","Academic, hospital & other",2,0,Other / not classified
-Patrick Henn,"Academic, hospital & other",2,0,Haematology
-Transcend Therapeutics,Industry,2,0,Mental health
-Leiden University Medical Center,"Academic, hospital & other",2,2,Renal & urology
-Sligo General Hospital,"Academic, hospital & other",2,2,Dermatology
-"Alkermes, Inc.",Industry,2,0,Mental health
-"VisionCare, Inc.",Industry,2,1,Ophthalmology
-"Genzyme, a Sanofi Company",Industry,2,0,Haematology
-Humanitas Mirasole SpA,"Academic, hospital & other",2,0,Neurology
-Nutricia Research,Industry,2,0,Oncology
-Abivax S.A.,Industry,2,1,Gastro & liver
-MoonLake Immunotherapeutics AG,Industry,2,0,Infectious disease
+patientMpower Ltd.,Industry,2,0,Respiratory
+"Disc Medicine, Inc",Industry,2,1,Metabolic & endocrine
+"Travere Therapeutics, Inc.",Industry,2,2,Neurology
 Academisch Medisch Centrum - Universiteit van Amsterdam (AMC-UvA),"Academic, hospital & other",2,1,Gastro & liver
-Smith & Nephew Orthopaedics AG,Industry,2,0,Dermatology
-"University Hospital, Antwerp","Academic, hospital & other",2,2,Oncology
 Connolly Hospital Blanchardstown,"Academic, hospital & other",2,0,Other / not classified
-"Loxo Oncology, Inc.",Industry,2,2,Oncology
-Liverpool John Moores University,"Academic, hospital & other",2,0,Other / not classified
 MVG Industries SAS,Industry,2,0,Oncology
-ProVerum Medical,Industry,2,2,Renal & urology
+"Revolution Medicines, Inc.",Industry,2,2,Oncology
+"University Hospital, Antwerp","Academic, hospital & other",2,2,Oncology
+Liverpool John Moores University,"Academic, hospital & other",2,0,Other / not classified
+Santhera Pharmaceuticals,Industry,2,1,Neurology
+"Loxo Oncology, Inc.",Industry,2,2,Oncology
 University Hospital Waterford,"Academic, hospital & other",2,0,Neurology
-DS Biopharma,Industry,2,0,Immunology
-"The National Children's Hospital, Tallaght","Academic, hospital & other",2,0,Oncology
-Freya Biosciences ApS,Industry,2,0,Other / not classified
-SparingVision,Industry,2,2,Ophthalmology
-European Myeloma Network B.V.,"Academic, hospital & other",2,2,Oncology
-Reckitt Benckiser Healthcare (UK) Limited,Industry,2,0,Dermatology
-Jazz Pharmaceuticals,Industry,2,1,Infectious disease
+Smith & Nephew Orthopaedics AG,Industry,2,0,Dermatology
+Nutricia Research,Industry,2,0,Oncology
+CSL Behring,Industry,2,1,Haematology
+MoonLake Immunotherapeutics AG,Industry,2,0,Infectious disease
+Children's Health Ireland,"Academic, hospital & other",2,0,Mental health
 "Mercator MedSystems, Inc.",Industry,2,2,Cardiovascular
 "St Vincent's University Hospital, Ireland","Academic, hospital & other",2,0,Neurology
-Santhera Pharmaceuticals,Industry,2,1,Neurology
-MedImmune LLC,Industry,2,0,Infectious disease
+Tallaght University Hospital,"Academic, hospital & other",2,0,Gastro & liver
+Jazz Pharmaceuticals,Industry,2,1,Infectious disease
+Reckitt Benckiser Healthcare (UK) Limited,Industry,2,0,Dermatology
+MedImmune LLC,Industry,2,0,Oncology
+"Sarepta Therapeutics, Inc.",Industry,2,0,Neurology
 Amylyx Pharmaceuticals Inc.,Industry,2,0,Neurology
-"ImmunoGen, Inc.",Industry,2,0,Oncology
+Freya Biosciences ApS,Industry,2,0,Other / not classified
+UNICANCER,"Academic, hospital & other",2,2,Oncology
 Nuritas Ltd,Industry,2,0,Other / not classified
-Société des Produits Nestlé (SPN),Industry,2,0,Other / not classified
-"Anthos Therapeutics, Inc.",Industry,2,0,Cardiovascular
-Institut de Recherches Internationales Servier,"Academic, hospital & other",2,1,Oncology
+"The National Children's Hospital, Tallaght","Academic, hospital & other",2,0,Oncology
+DS Biopharma,Industry,2,0,Immunology
+"ImmunoGen, Inc.",Industry,2,0,Oncology
 Cambridge Glycoscience,Industry,2,0,Other / not classified
-Children's Health Ireland,"Academic, hospital & other",2,0,Mental health
+"Anthos Therapeutics, Inc.",Industry,2,0,Cardiovascular
+Société des Produits Nestlé (SPN),Industry,2,0,Other / not classified
+"VisionCare, Inc.",Industry,2,1,Ophthalmology
+Transcend Therapeutics,Industry,2,0,Mental health
+Humanitas Mirasole SpA,"Academic, hospital & other",2,0,Neurology
 Biogen,Industry,2,1,Neurology
-CSL Behring,Industry,2,1,Haematology
-Ottawa Hospital Research Institute,"Academic, hospital & other",2,1,Cardiovascular
+SparingVision,Industry,2,2,Ophthalmology
+"Gossamer Bio USA, Inc.",Industry,2,1,Respiratory
+"Genzyme, a Sanofi Company",Industry,2,0,Haematology
+Unilever R&D,Industry,2,0,Other / not classified
+Pendulum Therapeutics,Industry,2,1,Metabolic & endocrine
+Arrowhead Pharmaceuticals,Industry,2,0,Respiratory
+"Entrada Therapeutics, Inc.",Industry,2,2,Neurology
 Minerva Neurosciences,Industry,2,0,Other / not classified
-Arch Therapeutics,Industry,1,0,Oncology
-"Alpine Immune Sciences Inc, A Subsidiary of Vertex",Industry,1,1,Immunology
-Blueprint Medicines Corporation,Industry,1,1,Oncology
-Conor Fearon,"Academic, hospital & other",1,0,Neurology
-PTC Therapeutics,Industry,1,1,Neurology
-Protembis GmbH,Industry,1,0,Cardiovascular
-"Renew Research, LLC","Academic, hospital & other",1,0,Neurology
-"Vital Therapies, Inc.",Industry,1,0,Other / not classified
-Ottimo Pharma Limited,Industry,1,1,Other / not classified
-"Luminate Medical, Inc.",Industry,1,1,Other / not classified
-"Harmony Biosciences Management, Inc.",Industry,1,0,Neurology
-University Hospitals of Derby and Burton NHS Foundation Trust,"Academic, hospital & other",1,1,Oncology
-Silver Cloud Health,"Academic, hospital & other",1,0,Mental health
-"Traws Pharma, Inc.",Industry,1,0,Haematology
-Atlantic Pharmaceuticals Ltd,Industry,1,0,Gastro & liver
-ECOG-ACRIN Cancer Research Group,"Academic, hospital & other",1,1,Oncology
-ACS Biomarker,"Academic, hospital & other",1,0,Cardiovascular
-HidraMed Solutions Ltd,Industry,1,0,Infectious disease
-Prilenia,Industry,1,1,Neurology
-Innocoll,Industry,1,0,Cardiovascular
-Melanoma and Skin Cancer Trials Limited,"Academic, hospital & other",1,1,Oncology
-University Medical Center Nijmegen,"Academic, hospital & other",1,1,Oncology
-Amryt Research Limited,Industry,1,0,Dermatology
-Stimdia Medical Inc.,Industry,1,0,Other / not classified
-"Gossamer Bio USA, Inc.",Industry,1,1,Respiratory
-Zymeworks BC Inc.,Industry,1,1,Oncology
-ECRI bv,Industry,1,0,Cardiovascular
-Vivasure Medical Limited,Industry,1,0,Other / not classified
-University of Leicester,"Academic, hospital & other",1,0,Metabolic & endocrine
-The Humanix,Industry,1,1,Neurology
-Clinical Urology and Epidemiology Working Group,"Academic, hospital & other",1,0,Renal & urology
-Genmab,Industry,1,1,Oncology
-Erchonia Corporation,Industry,1,0,Other / not classified
-"Seigla Medical, Inc.",Industry,1,0,Cardiovascular
-Associazione Italiana Ematologia Oncologia Pediatrica,"Academic, hospital & other",1,1,Oncology
-Vrije Universiteit Brussel,"Academic, hospital & other",1,0,Oncology
-UMC Utrecht,"Academic, hospital & other",1,1,Infectious disease
-Finzelberg GmbH & Co. KG,Industry,1,1,Other / not classified
-PolyPid Ltd.,Industry,1,0,Infectious disease
-Elisabetta Brigo,"Academic, hospital & other",1,1,Musculoskeletal
-Biosensors Europe SA,Industry,1,0,Cardiovascular
-Tate & Lyle,Industry,1,0,Metabolic & endocrine
-Elevre Medical Ltd.,Industry,1,0,Respiratory
-Bicara Therapeutics,Industry,1,1,Oncology
-Mediar Therapeutics,Industry,1,1,Respiratory
-Upstream Bio Inc.,Industry,1,1,Infectious disease
-4D pharma plc,Industry,1,0,Gastro & liver
-Biotest,Industry,1,1,Infectious disease
-Valbiotis,Industry,1,0,Metabolic & endocrine
-Fractyl Health Inc.,Industry,1,0,Immunology
-Meditrix Corp,Industry,1,0,Other / not classified
-Dublin Dental University Hospital,"Academic, hospital & other",1,0,Other / not classified
-"Vega Therapeutics, Inc",Industry,1,1,Haematology
-OHB Neonatology Ltd.,Industry,1,1,Respiratory
-"Kyowa Kirin, Inc.",Industry,1,0,Metabolic & endocrine
-Sublimity Therapeutics Holdco Limited,Industry,1,0,Gastro & liver
-Bactolife A/S,Industry,1,0,Other / not classified
-Rain Oncology Inc,Industry,1,0,Oncology
-Sciensano,"Academic, hospital & other",1,0,Oncology
-Our Lady's Hospice and Care Services,"Academic, hospital & other",1,1,Other / not classified
-British Columbia Cancer Agency,"Academic, hospital & other",1,1,Oncology
-Ferrer Internacional S.A.,Industry,1,0,Neurology
-The Netherlands Cancer Institute,"Academic, hospital & other",1,1,Oncology
-University of Giessen,"Academic, hospital & other",1,0,Other / not classified
-ARC Devices,Industry,1,0,Other / not classified
-Italfarmaco,Industry,1,1,Oncology
-Cybin IRL Limited,Industry,1,1,Mental health
-"Teva Branded Pharmaceutical Products R&D, Inc.",Industry,1,0,Neurology
-QurAlis Corporation,Industry,1,1,Neurology
+Patrick Henn,"Academic, hospital & other",2,0,Other / not classified
+BioGaia AB,Industry,2,0,Congenital & genetic
+Leiden University Medical Center,"Academic, hospital & other",2,2,Renal & urology
+"Alkermes, Inc.",Industry,2,0,Mental health
+Abivax S.A.,Industry,2,1,Gastro & liver
+University Hospital of Limerick,"Academic, hospital & other",2,0,Cardiovascular
+Sligo General Hospital,"Academic, hospital & other",2,2,Dermatology
+ProVerum Medical,Industry,2,2,Renal & urology
+Institut de Recherches Internationales Servier,"Academic, hospital & other",2,1,Oncology
+"National University of Ireland, Maynooth","Academic, hospital & other",2,0,Other / not classified
+Ottawa Hospital Research Institute,"Academic, hospital & other",2,1,Cardiovascular
+"Bold Therapeutics, Inc.",Industry,1,1,Oncology
+Immunocore Ltd,Industry,1,1,Other / not classified
+UNEEG Medical A/S,Industry,1,1,Neurology
 Alcon Research,Industry,1,0,Other / not classified
 "DeRoyal Industries, Inc.",Industry,1,0,Cardiovascular
-UNEEG Medical A/S,Industry,1,1,Neurology
-"Day One Biopharmaceuticals, Inc.",Industry,1,1,Other / not classified
 Repertoire Immune Medicines,Industry,1,1,Other / not classified
-Corcept Therapeutics,Industry,1,1,Neurology
 Essilor International,Industry,1,1,Ophthalmology
-"Paul Speiser, Prof.MD,","Academic, hospital & other",1,0,Oncology
-"Nanjing Nutrabuilding Bio-tech Co., Ltd.","Academic, hospital & other",1,0,Other / not classified
 "Dicerna Pharmaceuticals, Inc., a Novo Nordisk company",Industry,1,0,Respiratory
+"Kyowa Kirin, Inc.",Industry,1,0,Metabolic & endocrine
+"Blueprint Medicines, a Sanofi Company",Industry,1,1,Oncology
 Irish Research Radiation Oncology Group,"Academic, hospital & other",1,0,Oncology
+QurAlis Corporation,Industry,1,1,Neurology
 Singapore General Hospital,"Academic, hospital & other",1,0,Cardiovascular
-"Bold Therapeutics, Inc.",Industry,1,1,Oncology
 "Kamada, Ltd.",Industry,1,0,Respiratory
 Adagio Medical,Industry,1,0,Cardiovascular
+ARC Devices,Industry,1,0,Other / not classified
 Carl Zeiss Meditec AG,Industry,1,0,Ophthalmology
-Alliance for Clinical Trials in Oncology,"Academic, hospital & other",1,1,Oncology
-Immunocore Ltd,Industry,1,1,Other / not classified
+"Seigla Medical, Inc.",Industry,1,0,Cardiovascular
 Hansa Biopharma AB,Industry,1,0,Immunology
+Our Lady's Hospice and Care Services,"Academic, hospital & other",1,1,Other / not classified
 Instituto de Investigación Sanitaria de la Fundación Jiménez Díaz,"Academic, hospital & other",1,1,Cardiovascular
-NEAT ID Foundation,"Academic, hospital & other",1,0,Immunology
 "Olema Oncology, Inc.",Industry,1,1,Oncology
 Dr. Brian Hallahan,"Academic, hospital & other",1,0,Mental health
 Erasmus University Rotterdam,"Academic, hospital & other",1,1,Other / not classified
-Centre hospitalier de l'Université de Montréal (CHUM),"Academic, hospital & other",1,0,Renal & urology
-"Stemline Therapeutics, Inc.",Industry,1,0,Oncology
-Spruce Biosciences,Industry,1,0,Metabolic & endocrine
-Cliodhna Browne,"Academic, hospital & other",1,0,Renal & urology
+OHB Neonatology Ltd.,Industry,1,1,Respiratory
 Patrick Morris,"Academic, hospital & other",1,1,Oncology
 Bluedrop Medical Limited,Industry,1,0,Cardiovascular
+Centre hospitalier de l'Université de Montréal (CHUM),"Academic, hospital & other",1,0,Renal & urology
+"Stemline Therapeutics, Inc.",Industry,1,0,Oncology
+Cliodhna Browne,"Academic, hospital & other",1,0,Renal & urology
 C. R. Bard,Industry,1,0,Cardiovascular
-Synthekine,Industry,1,1,Oncology
-"Tesaro, Inc.",Industry,1,1,Oncology
+Bactolife A/S,Industry,1,0,Other / not classified
 Concept Medical Inc.,Industry,1,0,Cardiovascular
 Technical University of Munich,"Academic, hospital & other",1,1,Other / not classified
-"TWi Biotechnology, Inc.",Industry,1,1,Dermatology
-"University Hospital, Basel, Switzerland","Academic, hospital & other",1,1,Oncology
-"National Maternity Hospital, Ireland","Academic, hospital & other",1,1,Renal & urology
+"Tesaro, Inc.",Industry,1,0,Oncology
 "Inhibrx Biosciences, Inc",Industry,1,1,Other / not classified
+"TWi Biotechnology, Inc.",Industry,1,1,Dermatology
 Chr Hansen - part of Novonesis,Industry,1,1,Other / not classified
 Beeline Medicines Corporation,Industry,1,1,Immunology
+"National Maternity Hospital, Ireland","Academic, hospital & other",1,1,Renal & urology
+"University Hospital, Basel, Switzerland","Academic, hospital & other",1,1,Oncology
 "University of Turin, Italy","Academic, hospital & other",1,1,Respiratory
-Beam Therapeutics Inc.,Industry,1,1,Respiratory
-"Apellis Pharmaceuticals, Inc.",Industry,1,0,Neurology
-"ReCor Medical, Inc.",Industry,1,1,Cardiovascular
-"Crescent Biopharma, Inc.",Industry,1,1,Oncology
-UAS Labs LLC,Industry,1,0,Other / not classified
-Kira Murphy,"Academic, hospital & other",1,0,Oncology
-Radboud University Medical Center,"Academic, hospital & other",1,0,Mental health
-University of Edinburgh,"Academic, hospital & other",1,0,Dermatology
-Clinical Centre of Serbia,"Academic, hospital & other",1,0,Cardiovascular
-Karolinska University Hospital,"Academic, hospital & other",1,1,Oncology
-Irish Centre for Fetal and Neonatal Translational Research,"Academic, hospital & other",1,0,Renal & urology
-Danish Multiple Sclerosis Hospitals,"Academic, hospital & other",1,1,Neurology
-Queen Mary University of London,"Academic, hospital & other",1,0,Other / not classified
-Insmed Incorporated,Industry,1,0,Other / not classified
-Unity Health Toronto,"Academic, hospital & other",1,0,Renal & urology
-Mario Negri Institute for Pharmacological Research,"Academic, hospital & other",1,0,Metabolic & endocrine
-St. Antonius Hospital,"Academic, hospital & other",1,0,Cardiovascular
-University of Sydney,"Academic, hospital & other",1,1,Oncology
-"Institut National de la Santé Et de la Recherche Médicale, France","Academic, hospital & other",1,0,Cardiovascular
-Vastra Gotaland Region,"Academic, hospital & other",1,1,Oncology
-Probi AB,Industry,1,0,Other / not classified
-Kerry Group P.L.C,Industry,1,1,Neurology
-Nutricia UK Ltd,Industry,1,0,Other / not classified
-Danisco,Industry,1,0,Other / not classified
-University of Minnesota,"Academic, hospital & other",1,0,Infectious disease
-"Kanyos Bio, Inc., a wholly-owned subsidiary of Anokion SA",Industry,1,0,Metabolic & endocrine
-"Mount Sinai Hospital, Canada","Academic, hospital & other",1,1,Cardiovascular
-"Mayo General Hospital, Ireland","Academic, hospital & other",1,0,Other / not classified
-Chrysea Labs Lda,Industry,1,0,Other / not classified
-Neuravi Limited,Industry,1,1,Cardiovascular
-"Taiho Oncology, Inc.",Industry,1,0,Oncology
-Rachael Cusack,"Academic, hospital & other",1,0,Infectious disease
-"Intervene, Inc.",Industry,1,1,Cardiovascular
-Karyopharm Therapeutics Inc,Industry,1,1,Oncology
-Amazentis SA,Industry,1,1,Other / not classified
-Fondazione Michelangelo,"Academic, hospital & other",1,0,Oncology
-"K-Group, Beta, Inc., a wholly owned subsidiary of Zentalis Pharmaceuticals, Inc",Industry,1,1,Oncology
-Immutep S.A.S.,Industry,1,1,Oncology
-Saint John of God Intellectual Disability Services - Dublin South East,"Academic, hospital & other",1,1,Neurology
-University of Warwick,"Academic, hospital & other",1,0,Mental health
-Immunovant Sciences GmbH,Industry,1,1,Neurology
-"Endeavor Biomedicines, Inc.",Industry,1,0,Respiratory
-Mitocholine Ltd,Industry,1,0,Mental health
-Inotrem,Industry,1,1,Infectious disease
-Catabasis Pharmaceuticals,Industry,1,0,Neurology
-"Vedanta Biosciences, Inc.",Industry,1,1,Infectious disease
-National Cancer Institute (NCI),"Academic, hospital & other",1,1,Oncology
-Ipsen,Industry,1,0,Other / not classified
-Microphyt,Industry,1,0,Mental health
-University of Oxford,"Academic, hospital & other",1,0,Infectious disease
-Hidde van der Ploeg,"Academic, hospital & other",1,1,Other / not classified
-"Iambic Therapeutics, Inc",Industry,1,1,Oncology
-Dearbhla Burke,"Academic, hospital & other",1,0,Neurology
-GBG Forschungs GmbH,"Academic, hospital & other",1,1,Oncology
-A-Mansia Biotech S.A.,Industry,1,0,Metabolic & endocrine
-Galecto Biotech AB,Industry,1,0,Respiratory
-Renal Dynamics GmbH,Industry,1,0,Other / not classified
-Feeltect Limited,Industry,1,1,Cardiovascular
-Monica Klungland Torstveit,"Academic, hospital & other",1,0,Mental health
-Danone Global Research & Innovation Center,Industry,1,0,Other / not classified
-"GB002, Inc.",Industry,1,0,Respiratory
-"Otsuka Pharmaceutical Development & Commercialization, Inc.",Industry,1,0,Neurology
-Zydus Therapeutics Inc.,Industry,1,1,Neurology
-Sitryx Therapeutics Ltd,Industry,1,1,Other / not classified
-Grifols Therapeutics LLC,Industry,1,1,Respiratory
-Prothena Biosciences Ltd.,Industry,1,0,Metabolic & endocrine
-CatalYm GmbH,Industry,1,1,Oncology
-LNC THERAPEUTICS,Industry,1,0,Metabolic & endocrine
-Molnlycke Health Care AB,Industry,1,0,Cardiovascular
-"Biosense Webster, Inc.",Industry,1,0,Cardiovascular
-Washington University School of Medicine,"Academic, hospital & other",1,1,Neurology
-University of South Florida,"Academic, hospital & other",1,0,Cardiovascular
-Optimapharm,Industry,1,0,Cardiovascular
-"Zogenix, Inc.",Industry,1,1,Neurology
-King's College Hospital NHS Trust,"Academic, hospital & other",1,1,Ophthalmology
-"Ionis Pharmaceuticals, Inc.",Industry,1,1,Neurology
-"Institute of Cancer Research, United Kingdom","Academic, hospital & other",1,1,Oncology
-"Millennium Pharmaceuticals, Inc.",Industry,1,0,Oncology
-"Vyluma, Inc.",Industry,1,0,Ophthalmology
-Medical University of Graz,"Academic, hospital & other",1,0,Neurology
-KU Leuven,"Academic, hospital & other",1,0,Cardiovascular
-"Beaver-Visitec International, Inc.",Industry,1,0,Ophthalmology
-Parion Sciences,Industry,1,0,Respiratory
-Aslam Alkadhimi,"Academic, hospital & other",1,1,Dental & oral
-"Kiniksa Pharmaceuticals, Ltd.",Industry,1,0,Cardiovascular
-Dr. John Bartlett,"Academic, hospital & other",1,0,Cardiovascular
-"ResBiotic Nutrition, Inc.",Industry,1,0,Immunology
-"Institute for the Care of Mother and Child, Prague, Czech Republic","Academic, hospital & other",1,0,Infectious disease
-Robert Olson,"Academic, hospital & other",1,1,Other / not classified
-Summit Therapeutics,Industry,1,1,Oncology
-Mats Heyman,"Academic, hospital & other",1,1,Oncology
-Kyowa Kirin Pharmaceutical Development Ltd,Industry,1,0,Metabolic & endocrine
-"Verastem, Inc.",Industry,1,1,Other / not classified
-Idorsia Pharmaceuticals Ltd.,Industry,1,0,Cardiovascular
-Munster Technological University,"Academic, hospital & other",1,0,Mental health
-"National Institute for Prevention and Cardiovascular Health, Ireland","Academic, hospital & other",1,0,Cardiovascular
-Aarhus University Hospital Skejby,"Academic, hospital & other",1,1,Cardiovascular
-"EMD Serono Research & Development Institute, Inc.",Industry,1,0,Oncology
-PepsiCo Global R&D,Industry,1,0,Other / not classified
-Dermtreat,Industry,1,0,Dermatology
-Aliona Vilinsky-Redmond,"Academic, hospital & other",1,0,Other / not classified
-Bambino Gesù Hospital and Research Institute,"Academic, hospital & other",1,0,Infectious disease
-"Nimbus Wadjet, Inc.",Industry,1,1,Metabolic & endocrine
-Vetex Medical Ltd.,Industry,1,0,Cardiovascular
-Solvotrin Innovations Ltd,Industry,1,0,Haematology
-Cappagh National Orthopaedic Hospital,"Academic, hospital & other",1,1,Musculoskeletal
-Region Skane,"Academic, hospital & other",1,1,Neurology
-"Greenwich LifeSciences, Inc.",Industry,1,1,Oncology
-Centre Leon Berard,"Academic, hospital & other",1,1,Other / not classified
-Centre for Eye Research Ireland,"Academic, hospital & other",1,0,Ophthalmology
-Basilea Pharmaceutica,Industry,1,0,Oncology
-Shannon Hernon,"Academic, hospital & other",1,0,Cardiovascular
-Eclipse Medical Ltd.,Industry,1,1,Other / not classified
-Generate Biomedicines,Industry,1,1,Immunology
-PDS Biotechnology Corp.,Industry,1,0,Oncology
-The Cleveland Clinic,"Academic, hospital & other",1,1,Metabolic & endocrine
-Savara Inc.,Industry,1,1,Other / not classified
-Oslo University Hospital,"Academic, hospital & other",1,0,Infectious disease
-LUMA Vision Ltd.,Industry,1,0,Cardiovascular
-Kyntra Bio,Industry,1,0,Respiratory
-"Alliance Foundation Trials, LLC.","Academic, hospital & other",1,1,Oncology
-NHS Greater Glasgow and Clyde,"Academic, hospital & other",1,1,Cardiovascular
-H. Lundbeck A/S,Industry,1,1,Metabolic & endocrine
-Prof. Arie Levine,"Academic, hospital & other",1,0,Gastro & liver
-Alice Stanton,"Academic, hospital & other",1,0,Other / not classified
-Perelel Inc.,Industry,1,0,Other / not classified
-London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's,"Academic, hospital & other",1,1,Oncology
-Concept Medicals BV,Industry,1,0,Cardiovascular
-Horopito Limited,Industry,1,0,Other / not classified
-Louise McKean,"Academic, hospital & other",1,0,Oncology
-Ruairí Floyd,"Academic, hospital & other",1,0,Metabolic & endocrine
-W.L.Gore & Associates,Industry,1,1,Cardiovascular
-Aker BioMarine Human Ingredients AS,Industry,1,0,Other / not classified
-AM-Pharma,Industry,1,0,Other / not classified
-Exelixis,Industry,1,1,Oncology
-"Macquarie University, Australia","Academic, hospital & other",1,0,Neurology
+"Day One Biopharmaceuticals, Inc.",Industry,1,1,Other / not classified
 "FUJIFILM Toyama Chemical Co., Ltd.",Industry,1,0,Mental health
-Uskudar University,"Academic, hospital & other",1,0,Other / not classified
-Mark Ledwidge,"Academic, hospital & other",1,0,Cardiovascular
-Neuravi Inc.,Industry,1,0,Cardiovascular
+Amazentis SA,Industry,1,1,Other / not classified
+"K-Group, Beta, Inc., a wholly owned subsidiary of Zentalis Pharmaceuticals, Inc",Industry,1,1,Oncology
+"Institute for the Care of Mother and Child, Prague, Czech Republic","Academic, hospital & other",1,0,Infectious disease
+"Ionis Pharmaceuticals, Inc.",Industry,1,1,Neurology
+Dr. John Bartlett,"Academic, hospital & other",1,0,Cardiovascular
+Mats Heyman,"Academic, hospital & other",1,1,Oncology
+NoNO Inc.,Industry,1,0,Cardiovascular
+Dermtreat,Industry,1,0,Dermatology
 Seagen Inc.,Industry,1,0,Oncology
 Merrion Fertility Clinic,"Academic, hospital & other",1,1,Renal & urology
+"Lifetech Scientific (Shenzhen) Co., Ltd.",Industry,1,0,Cardiovascular
+Mark Ledwidge,"Academic, hospital & other",1,0,Cardiovascular
+Exelixis,Industry,1,1,Oncology
+Uskudar University,"Academic, hospital & other",1,0,Other / not classified
+"Foundry Innovation & Research 1, Limited (FIRE1)",Industry,1,1,Cardiovascular
+Inotrem,Industry,1,1,Infectious disease
+Alice Stanton,"Academic, hospital & other",1,0,Other / not classified
+Washington University School of Medicine,"Academic, hospital & other",1,1,Neurology
+Zydus Therapeutics Inc.,Industry,1,1,Neurology
+Grifols Therapeutics LLC,Industry,1,1,Respiratory
+"Alliance Foundation Trials, LLC.","Academic, hospital & other",1,1,Oncology
+Prof. Arie Levine,"Academic, hospital & other",1,0,Gastro & liver
+NHS Greater Glasgow and Clyde,"Academic, hospital & other",1,1,Cardiovascular
+Concept Medicals BV,Industry,1,0,Cardiovascular
+London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's,"Academic, hospital & other",1,1,Oncology
+CatalYm GmbH,Industry,1,1,Oncology
+W.L.Gore & Associates,Industry,1,1,Cardiovascular
+LNC THERAPEUTICS,Industry,1,0,Metabolic & endocrine
+King's College Hospital NHS Trust,"Academic, hospital & other",1,1,Ophthalmology
+"Macquarie University, Australia","Academic, hospital & other",1,0,Neurology
+"Millennium Pharmaceuticals, Inc.",Industry,1,0,Oncology
+KU Leuven,"Academic, hospital & other",1,0,Cardiovascular
+University of Warwick,"Academic, hospital & other",1,0,Mental health
+AM-Pharma,Industry,1,0,Other / not classified
+"Kiniksa Pharmaceuticals, Ltd.",Industry,1,0,Cardiovascular
+Perelel Inc.,Industry,1,0,Other / not classified
+Kyntra Bio,Industry,1,0,Respiratory
+Horopito Limited,Industry,1,0,Other / not classified
+Neuravi Inc.,Industry,1,0,Cardiovascular
 "Charite University, Berlin, Germany","Academic, hospital & other",1,0,Cardiovascular
-"Cogent Biosciences, Inc.",Industry,1,1,Oncology
-LEO Pharma,Industry,1,1,Immunology
-Rousselot BVBA,Industry,1,1,Other / not classified
-"TORL Biotherapeutics, LLC",Industry,1,1,Oncology
+Ruairí Floyd,"Academic, hospital & other",1,0,Metabolic & endocrine
 Servier Affaires Médicales,Industry,1,1,Oncology
+"TORL Biotherapeutics, LLC",Industry,1,1,Oncology
+LEO Pharma,Industry,1,1,Immunology
+"Cogent Biosciences, Inc.",Industry,1,1,Oncology
+Rousselot BVBA,Industry,1,1,Other / not classified
 Population Health Research Institute,"Academic, hospital & other",1,1,Cardiovascular
 Inmunova S.A.,"Academic, hospital & other",1,1,Haematology
-"Revolution Medicines, Inc.",Industry,1,1,Oncology
+Louise McKean,"Academic, hospital & other",1,0,Oncology
+Aker BioMarine Human Ingredients AS,Industry,1,0,Other / not classified
 Shaare Zedek Medical Center,"Academic, hospital & other",1,0,Gastro & liver
 Windtree Therapeutics,Industry,1,0,Respiratory
-"Foundry Innovation & Research 1, Limited (FIRE1)",Industry,1,1,Cardiovascular
 GH Research Ireland Limited,Industry,1,0,Mental health
 University Hospital Muenster,"Academic, hospital & other",1,1,Oncology
-Integrum,Industry,1,0,Neurology
 Universidade Federal do Rio de Janeiro,"Academic, hospital & other",1,0,Mental health
 "Breast Cancer Trials, Australia and New Zealand","Academic, hospital & other",1,1,Oncology
-Medical Developments International Limited,Industry,1,0,Other / not classified
+Integrum,Industry,1,0,Neurology
 Orla Deegan,"Academic, hospital & other",1,0,Other / not classified
+Medical Developments International Limited,Industry,1,0,Other / not classified
 Murdoch Childrens Research Institute,"Academic, hospital & other",1,1,Infectious disease
-Galimedix Therapeutics Inc,Industry,1,1,Ophthalmology
 Spanish Breast Cancer Research Group,"Academic, hospital & other",1,0,Oncology
 "Medicenna Therapeutics, Inc.",Industry,1,1,Oncology
-NoNO Inc.,Industry,1,0,Cardiovascular
-"Gustave Roussy, Cancer Campus, Grand Paris","Academic, hospital & other",1,0,Oncology
+Galimedix Therapeutics Inc,Industry,1,1,Ophthalmology
+University of Alberta,"Academic, hospital & other",1,1,Renal & urology
 Dyne Therapeutics,Industry,1,1,Neurology
 Deerland Enzymes,Industry,1,0,Other / not classified
-University of Alberta,"Academic, hospital & other",1,1,Renal & urology
+"Gustave Roussy, Cancer Campus, Grand Paris","Academic, hospital & other",1,0,Oncology
 Terremoto Biosciences Inc.,Industry,1,1,Oncology
 "Wave Life Sciences USA, Inc.",Industry,1,0,Other / not classified
-"Junlebao Dairy Group Co., Ltd.",Industry,1,0,Other / not classified
 vTv Therapeutics,Industry,1,0,Neurology
-"Lifetech Scientific (Shenzhen) Co., Ltd.",Industry,1,0,Cardiovascular
+"Junlebao Dairy Group Co., Ltd.",Industry,1,0,Other / not classified
+Prothena Biosciences Ltd.,Industry,1,0,Metabolic & endocrine
+"Biosense Webster, Inc.",Industry,1,0,Cardiovascular
+Savara Inc.,Industry,1,1,Other / not classified
+Finzelberg GmbH & Co. KG,Industry,1,1,Other / not classified
+Elisabetta Brigo,"Academic, hospital & other",1,1,Musculoskeletal
+PolyPid Ltd.,Industry,1,0,Infectious disease
+UMC Utrecht,"Academic, hospital & other",1,1,Infectious disease
+Elevre Medical Ltd.,Industry,1,0,Respiratory
+Tate & Lyle,Industry,1,0,Metabolic & endocrine
+Biosensors Europe SA,Industry,1,0,Cardiovascular
+Bicara Therapeutics,Industry,1,1,Oncology
+Mediar Therapeutics,Industry,1,1,Respiratory
+4D pharma plc,Industry,1,0,Gastro & liver
+Biotest,Industry,1,1,Infectious disease
+Meditrix Corp,Industry,1,0,Other / not classified
+Valbiotis,Industry,1,0,Metabolic & endocrine
+Fractyl Health Inc.,Industry,1,0,Immunology
+Dublin Dental University Hospital,"Academic, hospital & other",1,0,Other / not classified
+University of Giessen,"Academic, hospital & other",1,0,Other / not classified
+Synthekine,Industry,1,1,Oncology
+Associazione Italiana Ematologia Oncologia Pediatrica,"Academic, hospital & other",1,1,Oncology
+Spruce Biosciences,Industry,1,0,Metabolic & endocrine
+Alliance for Clinical Trials in Oncology,"Academic, hospital & other",1,1,Oncology
+Erchonia Corporation,Industry,1,0,Other / not classified
+Optimapharm,Industry,1,0,Cardiovascular
+Beam Therapeutics Inc.,Industry,1,1,Respiratory
+British Columbia Cancer Agency,"Academic, hospital & other",1,1,Oncology
+Sciensano,"Academic, hospital & other",1,0,Oncology
+"Beaver-Visitec International, Inc.",Industry,1,0,Ophthalmology
+"Institute of Cancer Research, United Kingdom","Academic, hospital & other",1,1,Oncology
+Rain Oncology Inc,Industry,1,0,Oncology
+"Vega Therapeutics, Inc",Industry,1,1,Haematology
+"Vyluma, Inc.",Industry,1,0,Ophthalmology
+The Netherlands Cancer Institute,"Academic, hospital & other",1,1,Oncology
+Medical University of Graz,"Academic, hospital & other",1,0,Neurology
+Aslam Alkadhimi,"Academic, hospital & other",1,1,Dental & oral
+Sublimity Therapeutics Holdco Limited,Industry,1,0,Gastro & liver
+Ferrer Internacional S.A.,Industry,1,0,Neurology
+Karyopharm Therapeutics Inc,Industry,1,1,Oncology
+Italfarmaco,Industry,1,1,Oncology
+"ResBiotic Nutrition, Inc.",Industry,1,0,Immunology
+Kyowa Kirin Pharmaceutical Development Ltd,Industry,1,0,Metabolic & endocrine
+Robert Olson,"Academic, hospital & other",1,1,Other / not classified
+Cybin IRL Limited,Industry,1,1,Mental health
+"Teva Branded Pharmaceutical Products R&D, Inc.",Industry,1,0,Neurology
+Idorsia Pharmaceuticals Ltd.,Industry,1,0,Cardiovascular
+"National Institute for Prevention and Cardiovascular Health, Ireland","Academic, hospital & other",1,0,Cardiovascular
+Munster Technological University,"Academic, hospital & other",1,0,Mental health
+Aliona Vilinsky-Redmond,"Academic, hospital & other",1,0,Other / not classified
+PepsiCo Global R&D,Industry,1,0,Other / not classified
+"EMD Serono Research & Development Institute, Inc.",Industry,1,0,Oncology
+Aarhus University Hospital Skejby,"Academic, hospital & other",1,1,Cardiovascular
+Corcept Therapeutics,Industry,1,1,Neurology
+"Nimbus Wadjet, Inc.",Industry,1,1,Metabolic & endocrine
+Bambino Gesù Hospital and Research Institute,"Academic, hospital & other",1,0,Infectious disease
+Vetex Medical Ltd.,Industry,1,0,Cardiovascular
+Cappagh National Orthopaedic Hospital,"Academic, hospital & other",1,1,Musculoskeletal
+"Paul Speiser, Prof.MD,","Academic, hospital & other",1,0,Oncology
+Region Skane,"Academic, hospital & other",1,1,Neurology
+"Greenwich LifeSciences, Inc.",Industry,1,1,Oncology
+NEAT ID Foundation,"Academic, hospital & other",1,0,Immunology
+Basilea Pharmaceutica,Industry,1,0,Oncology
+Shannon Hernon,"Academic, hospital & other",1,0,Cardiovascular
+Centre for Eye Research Ireland,"Academic, hospital & other",1,0,Ophthalmology
+Eclipse Medical Ltd.,Industry,1,1,Other / not classified
+"Nanjing Nutrabuilding Bio-tech Co., Ltd.","Academic, hospital & other",1,0,Other / not classified
+Generate Biomedicines,Industry,1,1,Immunology
+The Cleveland Clinic,"Academic, hospital & other",1,1,Metabolic & endocrine
+Oslo University Hospital,"Academic, hospital & other",1,0,Infectious disease
+Vrije Universiteit Brussel,"Academic, hospital & other",1,0,Oncology
+"Vital Therapies, Inc.",Industry,1,0,Other / not classified
+LUMA Vision Ltd.,Industry,1,0,Cardiovascular
+Ottimo Pharma Limited,Industry,1,1,Other / not classified
+Innocoll,Industry,1,0,Cardiovascular
+ACS Biomarker,"Academic, hospital & other",1,0,Cardiovascular
+"Luminate Medical, Inc.",Industry,1,1,Other / not classified
+"Traws Pharma, Inc.",Industry,1,0,Haematology
+Ipsen,Industry,1,0,Other / not classified
+Sitryx Therapeutics Ltd,Industry,1,1,Other / not classified
+University Hospitals of Derby and Burton NHS Foundation Trust,"Academic, hospital & other",1,1,Oncology
+"Alpine Immune Sciences Inc, A Subsidiary of Vertex",Industry,1,1,Immunology
+Danone Global Research & Innovation Center,Industry,1,0,Other / not classified
+Conor Fearon,"Academic, hospital & other",1,0,Neurology
+"Otsuka Pharmaceutical Development & Commercialization, Inc.",Industry,1,0,Neurology
+PTC Therapeutics,Industry,1,1,Neurology
+Feeltect Limited,Industry,1,1,Cardiovascular
+Protembis GmbH,Industry,1,0,Cardiovascular
+"Renew Research, LLC","Academic, hospital & other",1,0,Neurology
+Monica Klungland Torstveit,"Academic, hospital & other",1,0,Mental health
+A-Mansia Biotech S.A.,Industry,1,0,Metabolic & endocrine
+"Harmony Biosciences Management, Inc.",Industry,1,0,Neurology
+Silver Cloud Health,"Academic, hospital & other",1,0,Mental health
+Atlantic Pharmaceuticals Ltd,Industry,1,0,Gastro & liver
+Galecto Biotech AB,Industry,1,0,Respiratory
+Renal Dynamics GmbH,Industry,1,0,Other / not classified
+GBG Forschungs GmbH,"Academic, hospital & other",1,1,Oncology
+ECOG-ACRIN Cancer Research Group,"Academic, hospital & other",1,1,Oncology
+HidraMed Solutions Ltd,Industry,1,0,Infectious disease
+Prilenia,Industry,1,1,Neurology
+Dearbhla Burke,"Academic, hospital & other",1,0,Neurology
+Melanoma and Skin Cancer Trials Limited,"Academic, hospital & other",1,1,Oncology
+University Medical Center Nijmegen,"Academic, hospital & other",1,1,Oncology
+Microphyt,Industry,1,0,Mental health
+Stimdia Medical Inc.,Industry,1,0,Other / not classified
+Amryt Research Limited,Industry,1,0,Dermatology
+ECRI bv,Industry,1,0,Cardiovascular
+Vivasure Medical Limited,Industry,1,0,Other / not classified
+Zymeworks BC Inc.,Industry,1,1,Oncology
+University of Leicester,"Academic, hospital & other",1,0,Metabolic & endocrine
+Fundación GECP,"Academic, hospital & other",1,1,Oncology
+Genmab,Industry,1,1,Oncology
+Clinical Urology and Epidemiology Working Group,"Academic, hospital & other",1,0,Renal & urology
+The Humanix,Industry,1,1,Neurology
+Renaissance Pharma Ltd.,Industry,1,1,Other / not classified
+Rachael Cusack,"Academic, hospital & other",1,0,Infectious disease
+Irish Centre for Fetal and Neonatal Translational Research,"Academic, hospital & other",1,0,Renal & urology
+H. Lundbeck A/S,Industry,1,1,Metabolic & endocrine
+"Iambic Therapeutics, Inc",Industry,1,1,Oncology
+Hidde van der Ploeg,"Academic, hospital & other",1,1,Other / not classified
+University of Oxford,"Academic, hospital & other",1,0,Infectious disease
+National Cancer Institute (NCI),"Academic, hospital & other",1,1,Oncology
+"Vedanta Biosciences, Inc.",Industry,1,1,Infectious disease
+"Institut National de la Santé Et de la Recherche Médicale, France","Academic, hospital & other",1,0,Cardiovascular
+Catabasis Pharmaceuticals,Industry,1,0,Neurology
+"Endeavor Biomedicines, Inc.",Industry,1,0,Respiratory
+Mitocholine Ltd,Industry,1,0,Mental health
+Immunovant Sciences GmbH,Industry,1,1,Neurology
+Immutep S.A.S.,Industry,1,0,Oncology
+Saint John of God Intellectual Disability Services - Dublin South East,"Academic, hospital & other",1,1,Neurology
+Fondazione Michelangelo,"Academic, hospital & other",1,0,Oncology
+Molnlycke Health Care AB,Industry,1,0,Cardiovascular
+Solvotrin Innovations Ltd,Industry,1,0,Haematology
+University of South Florida,"Academic, hospital & other",1,0,Cardiovascular
+"Crescent Biopharma, Inc.",Industry,1,1,Oncology
+X4 Pharmaceuticals,Industry,1,1,Haematology
+UAS Labs LLC,Industry,1,0,Other / not classified
+"ReCor Medical, Inc.",Industry,1,1,Cardiovascular
+"Apellis Pharmaceuticals, Inc.",Industry,1,0,Neurology
+"Zogenix, Inc.",Industry,1,1,Neurology
+Kira Murphy,"Academic, hospital & other",1,0,Oncology
+Parion Sciences,Industry,1,0,Respiratory
+Radboud University Medical Center,"Academic, hospital & other",1,0,Mental health
+Karolinska University Hospital,"Academic, hospital & other",1,1,Oncology
+Clinical Centre of Serbia,"Academic, hospital & other",1,0,Cardiovascular
+University of Edinburgh,"Academic, hospital & other",1,0,Dermatology
+"Verastem, Inc.",Industry,1,1,Other / not classified
+Danish Multiple Sclerosis Hospitals,"Academic, hospital & other",1,1,Neurology
+Unity Health Toronto,"Academic, hospital & other",1,0,Renal & urology
+Insmed Incorporated,Industry,1,0,Other / not classified
+Queen Mary University of London,"Academic, hospital & other",1,0,Other / not classified
+Mario Negri Institute for Pharmacological Research,"Academic, hospital & other",1,0,Metabolic & endocrine
+University of Sydney,"Academic, hospital & other",1,1,Oncology
+St. Antonius Hospital,"Academic, hospital & other",1,0,Cardiovascular
+Centre Leon Berard,"Academic, hospital & other",1,1,Other / not classified
+PDS Biotechnology Corp.,Industry,1,0,Oncology
+University of Minnesota,"Academic, hospital & other",1,0,Infectious disease
+Vastra Gotaland Region,"Academic, hospital & other",1,1,Oncology
+Probi AB,Industry,1,0,Other / not classified
+Nutricia UK Ltd,Industry,1,0,Other / not classified
+Kerry Group P.L.C,Industry,1,1,Neurology
+Danisco,Industry,1,0,Other / not classified
+"Mount Sinai Hospital, Canada","Academic, hospital & other",1,1,Cardiovascular
+"Kanyos Bio, Inc., a wholly-owned subsidiary of Anokion SA",Industry,1,0,Metabolic & endocrine
+Chrysea Labs Lda,Industry,1,0,Other / not classified
+Neuravi Limited,Industry,1,1,Cardiovascular
+"Mayo General Hospital, Ireland","Academic, hospital & other",1,0,Other / not classified
+"Taiho Oncology, Inc.",Industry,1,0,Oncology
+"Intervene, Inc.",Industry,1,1,Cardiovascular
+Arch Therapeutics,Industry,1,0,Oncology

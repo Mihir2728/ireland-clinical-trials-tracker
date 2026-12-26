@@ -51,33 +51,35 @@ start_year,phase,trials
 2022,Phase 1/2,4
 2022,Phase 2,13
 2022,Phase 2/3,2
-2022,Phase 3,34
-2023,No phase (device/other),53
+2022,Phase 3,35
+2023,No phase (device/other),52
 2023,Phase 1,3
 2023,Phase 1/2,5
 2023,Phase 2,9
 2023,Phase 2/3,4
 2023,Phase 3,41
 2023,Phase 4,3
-2024,No phase (device/other),49
+2024,No phase (device/other),50
 2024,Phase 1,2
 2024,Phase 1/2,5
 2024,Phase 2,16
 2024,Phase 2/3,1
-2024,Phase 3,35
+2024,Phase 3,37
 2024,Phase 4,2
 2025,No phase (device/other),57
 2025,Phase 1,4
-2025,Phase 1/2,8
-2025,Phase 2,9
+2025,Phase 1/2,10
+2025,Phase 2,8
 2025,Phase 2/3,4
-2025,Phase 3,45
+2025,Phase 3,47
 2025,Phase 4,2
 2026,No phase (device/other),33
 2026,Phase 1,1
-2026,Phase 1/2,2
-2026,Phase 2,9
-2026,Phase 2/3,1
-2026,Phase 3,17
+2026,Phase 1/2,4
+2026,Phase 2,11
+2026,Phase 2/3,2
+2026,Phase 3,21
 2026,Phase 4,3
+2027,No phase (device/other),1
 2027,Phase 3,2
+2029,No phase (device/other),1
